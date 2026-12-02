@@ -56,7 +56,9 @@ The video is only useful because the drill data is trustworthy and modelled prop
 - **Scoring engine** ([`src/bu_scoring.py`](src/bu_scoring.py), standard library only, 86 tests). It replays the shot log and scores BU Exams I–VIII, the SFBA progressive ladders, clinic run-outs and supplemental drills. Drill scores and session totals are *always* rebuilt from the shots and never entered by hand, and `check` validates the whole dataset.
 - **Skill model** ([`src/bu_skill_model.py`](src/bu_skill_model.py)). Each Exam I progressive is a ±1 up-down staircase that converges on the level where P(success) = 0.5 (Wetherill & Levitt, 1965). A single final position is one noisy realisation of that threshold. The model pools every shot into P(success | level) = σ(β₀ + β₁·level), fitted by IRLS, and reports the frontier θ = −β₀/β₁ with a delta-method SE:
 
-  $$\operatorname{Var}(\hat\theta) \approx \frac{1}{\beta_1^2}\left[\operatorname{Var}(\beta_0) + \theta^2\operatorname{Var}(\beta_1) + 2\theta\operatorname{Cov}(\beta_0,\beta_1)\right]$$
+  ```math
+  \mathrm{Var}(\hat\theta) \approx \frac{1}{\beta_1^2}\left[\mathrm{Var}(\beta_0) + \theta^2\mathrm{Var}(\beta_1) + 2\theta\mathrm{Cov}(\beta_0,\beta_1)\right]
+  ```
 
 - **Weakness report** ([`src/bu_weakness_report.py`](src/bu_weakness_report.py)). Position-difficulty curves with Wilson intervals, failure modes (missed pot vs. cue-ball position vs. foul), and item-level tables. Its output picks which drill gets filmed next.
 - **Weekly digest** ([`src/bu_weekly_digest.py`](src/bu_weekly_digest.py)). A self-contained HTML report: the week's sessions, every ladder run, frontier trends, data-hygiene checks, and the skill plan (the stroke-video finding, the one cue and its test for each drill).
