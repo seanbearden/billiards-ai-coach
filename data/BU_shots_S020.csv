@@ -1,0 +1,21 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S020,2026-11-14,I,,F4,1,4,1,miss_position,,,pocket=foot-right
+S020,2026-11-14,I,,F4,2,3,1,miss_position,,,pocket=foot-right
+S020,2026-11-14,I,,F4,3,2,1,miss_position,,,pocket=foot-right
+S020,2026-11-14,I,,F4,4,1,1,success,,,pocket=foot-right
+S020,2026-11-14,I,,F4,5,2,1,foul,,off table,pocket=foot-right
+S020,2026-11-14,I,,F4,6,1,1,success,,,pocket=foot-right
+S020,2026-11-14,I,,F4,7,2,1,miss_position,,,pocket=foot-right
+S020,2026-11-14,I,,F4,8,1,1,miss_position,,,pocket=foot-right
+S020,2026-11-14,I,,F4,9,1,1,miss_position,,,pocket=foot-right
+S020,2026-11-14,I,,F4,10,1,1,miss_position,,,pocket=foot-right
+S020,2026-11-14,I,,F4,1,4,1,miss_position,,short,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,2,3,1,success,,,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,3,4,1,miss_pot,,,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,4,3,1,success,,,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,5,4,1,miss_position,,short,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,6,3,1,miss_position,,short,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,7,2,1,success,,,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,8,3,1,miss_position,,short,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,9,2,1,success,,,pocket=foot-right; run=2
+S020,2026-11-14,I,,F4,10,3,1,miss_position,,short,pocket=foot-right; run=2

@@ -1,0 +1,13 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S012,2026-09-07,X,,V156,1,1,1,success,3,"s,z,l",VEPP 156 break; interleaved with GH9 rack of same number
+S012,2026-09-07,X,,V156,2,2,1,success,1,r,VEPP 156 break; interleaved with GH9 rack of same number
+S012,2026-09-07,X,,V156,3,3,1,success,3,"r,s,p",VEPP 156 break; interleaved with GH9 rack of same number
+S012,2026-09-07,X,,V156,4,4,1,success,4,"r,s,z,l",VEPP 156 break; interleaved with GH9 rack of same number
+S012,2026-09-07,X,,V156,5,5,1,success,4,"c,s,z,p",VEPP 156 break; interleaved with GH9 rack of same number
+S012,2026-09-07,X,,V156,6,6,1,success,4,"s,z,p,l",VEPP 156 break; interleaved with GH9 rack of same number
+S012,2026-09-07,X,,GH9,1,1,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S012,2026-09-07,X,,GH9,2,2,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S012,2026-09-07,X,,GH9,3,3,1,miss_pot,2,remove=6,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S012,2026-09-07,X,,GH9,4,4,1,foul,0,"remove=6; scratch, ball pocketed on the foul not counted","9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S012,2026-09-07,X,,GH9,5,5,1,miss_pot,0,remove=6,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S012,2026-09-07,X,,GH9,6,6,1,success,4,remove=6,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"

@@ -1,0 +1,21 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S011,2026-09-06,X,,V156,1,1,1,success,3,"r,s,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,2,2,1,success,3,"r,z,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,3,3,1,success,3,"s,p,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,4,4,1,success,2,"r,s",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,5,5,1,success,4,"s,z,p,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,6,6,1,success,1,s,VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,7,7,1,success,4,"r,c,s,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,8,8,1,success,3,"r,s,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,9,9,1,success,3,"r,s,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,10,10,1,success,3,"r,s,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,11,11,1,success,3,"c,s,z",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,12,12,1,success,6,"r,c,s,z,p,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,13,13,1,success,5,"r,c,s,p,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,14,14,1,foul,1,scratch; r,VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,15,15,1,success,4,"r,c,s,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,16,16,1,success,5,"r,s,z,p,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,17,17,1,success,4,"r,s,z,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,18,18,1,success,4,"r,s,z,l",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,19,19,1,success,4,"r,c,s,z",VEPP 156 break; interleaved with GH9 rack of same number
+S011,2026-09-06,X,,V156,20,20,1,success,6,"r,c,s,z,p,l",VEPP 156 break; interleaved with GH9 rack of same number

@@ -1,0 +1,51 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S011,2026-09-06,I,,F6,1,1,1,success,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,2,2,1,miss_pot,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,3,3,1,miss_pot,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,4,4,1,miss_pot,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,5,5,1,miss_pot,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,6,6,1,miss_pot,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,7,7,1,success,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,8,8,1,success,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,9,9,1,miss_pot,,,cb=toward-foot; blocked
+S011,2026-09-06,I,,F6,10,10,1,success,,,cb=toward-foot; blocked; table change from this shot
+S011,2026-09-06,I,,F6,1,1,1,miss_pot,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,2,2,1,miss_pot,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,3,3,1,miss_pot,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,4,4,1,miss_pot,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,5,5,1,miss_pot,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,6,6,1,success,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,7,7,1,success,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,8,8,1,miss_pot,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,9,9,1,success,,,cb=toward-foot; run=2; blocked
+S011,2026-09-06,I,,F6,10,10,1,miss_pot,,,cb=toward-foot; run=2; blocked; table change from this shot
+S011,2026-09-06,I,,F6,1,1,1,miss_pot,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,2,2,1,miss_pot,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,3,3,1,miss_pot,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,4,4,1,miss_pot,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,5,5,1,miss_pot,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,6,6,1,success,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,7,7,1,success,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,8,8,1,miss_pot,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,9,9,1,miss_pot,,,cb=toward-foot; run=3; blocked
+S011,2026-09-06,I,,F6,10,10,1,miss_pot,,,cb=toward-foot; run=3; blocked; table change from this shot
+S011,2026-09-06,I,,F6,1,1,1,miss_pot,,,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,2,2,1,success,,,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,3,3,1,miss_pot,,,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,4,4,1,miss_pot,,,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,5,5,1,success,,,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,6,6,1,foul,,scratch,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,7,7,1,success,,,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,8,8,1,miss_pot,,,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,9,9,1,miss_pot,,,cb=toward-foot; run=4; blocked
+S011,2026-09-06,I,,F6,10,10,1,success,,,cb=toward-foot; run=4; blocked; table change from this shot
+S011,2026-09-06,I,,F6,1,1,1,success,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,2,2,1,miss_pot,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,3,3,1,miss_pot,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,4,4,1,miss_pot,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,5,5,1,miss_pot,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,6,6,1,success,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,7,7,1,miss_pot,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,8,8,1,miss_pot,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,9,9,1,success,,,cb=toward-foot; run=5; blocked
+S011,2026-09-06,I,,F6,10,10,1,miss_pot,,,cb=toward-foot; run=5; blocked; table change from this shot

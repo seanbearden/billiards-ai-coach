@@ -1,0 +1,96 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S029,2026-11-30,X,,101A,1,1,1,success,5,,
+S029,2026-11-30,X,,101A,2,2,1,miss_pot,3,,
+S029,2026-11-30,X,,101A,3,3,1,foul,4,scratch on 8,
+S029,2026-11-30,X,,101A,4,4,1,success,5,,
+S029,2026-11-30,X,,101A,5,5,1,miss_pot,2,,
+S029,2026-11-30,X,,101A,1,1,1,success,5,,run=2
+S029,2026-11-30,X,,101A,2,2,1,success,5,,run=2
+S029,2026-11-30,X,,101A,3,3,1,miss_pot,2,,run=2
+S029,2026-11-30,X,,101A,4,4,1,success,5,,run=2
+S029,2026-11-30,X,,101A,5,5,1,success,5,,run=2
+S029,2026-11-30,X,,101A,1,1,1,success,5,,run=3
+S029,2026-11-30,X,,101A,2,2,1,success,5,,run=3
+S029,2026-11-30,X,,101A,3,3,1,success,5,,run=3
+S029,2026-11-30,X,,101A,4,4,1,miss_pot,3,,run=3
+S029,2026-11-30,X,,101A,5,5,1,success,5,,run=3
+S029,2026-11-30,I,,F2,1,4,1,miss_position,,wide,filmed
+S029,2026-11-30,I,,F2,2,3,1,miss_position,,wide,filmed
+S029,2026-11-30,I,,F2,3,2,1,success,,,filmed
+S029,2026-11-30,I,,F2,4,3,1,miss_position,,wide,filmed
+S029,2026-11-30,I,,F2,5,2,1,success,,,filmed
+S029,2026-11-30,I,,F2,6,3,1,miss_position,,wide forward,filmed
+S029,2026-11-30,I,,F2,7,2,1,miss_position,,wide,filmed
+S029,2026-11-30,I,,F2,8,1,1,success,,,filmed
+S029,2026-11-30,I,,F2,9,2,1,miss_position,,back,filmed
+S029,2026-11-30,I,,F2,10,1,1,success,,,filmed
+S029,2026-11-30,I,,F2,1,4,1,success,,,run=2; filmed
+S029,2026-11-30,I,,F2,2,5,1,success,,,run=2; filmed
+S029,2026-11-30,I,,F2,3,6,1,miss_position,,forward,run=2; filmed
+S029,2026-11-30,I,,F2,4,5,1,miss_position,,forward,run=2; filmed
+S029,2026-11-30,I,,F2,5,4,1,miss_position,,wide,run=2; filmed
+S029,2026-11-30,I,,F2,6,3,1,miss_position,,forward,run=2; filmed
+S029,2026-11-30,I,,F2,7,2,1,success,,,run=2; filmed
+S029,2026-11-30,I,,F2,8,3,1,miss_position,,backward,run=2; filmed
+S029,2026-11-30,I,,F2,9,2,1,success,,,run=2; filmed
+S029,2026-11-30,I,,F2,10,3,1,success,,,run=2; filmed
+S029,2026-11-30,I,,F2,1,4,1,success,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,2,5,1,miss_position,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,3,4,1,success,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,4,5,1,success,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,5,6,1,miss_position,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,6,5,1,miss_position,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,7,4,1,miss_position,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,8,3,1,success,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,9,4,1,miss_position,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,10,3,1,success,,,run=3; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,1,4,1,miss_position,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,2,3,1,success,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,3,4,1,miss_position,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,4,3,1,success,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,5,4,1,success,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,6,5,1,miss_position,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,7,4,1,miss_position,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,8,3,1,miss_position,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,9,2,1,miss_position,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,10,1,1,success,,,run=4; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,1,4,1,miss_position,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,2,3,1,success,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,3,4,1,success,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,4,5,1,success,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,5,6,1,miss_position,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,6,5,1,miss_position,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,7,4,1,miss_position,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,8,3,1,miss_position,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,9,2,1,success,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,10,3,1,success,,,run=5; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,1,4,1,miss_position,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,2,3,1,miss_position,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,3,2,1,success,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,4,3,1,miss_position,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,5,2,1,success,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,6,3,1,success,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,7,4,1,miss_position,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,8,3,1,success,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,9,4,1,miss_position,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,10,3,1,miss_position,,,run=6; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,1,4,1,miss_position,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,2,3,1,success,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,3,4,1,success,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,4,5,1,miss_position,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,5,4,1,miss_position,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,6,3,1,success,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,7,4,1,miss_position,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,8,3,1,success,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,9,4,1,miss_position,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F2,10,3,1,success,,,run=7; filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,1,4,1,miss_position,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,2,3,1,miss_position,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,3,2,1,miss_position,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,4,1,1,success,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,5,2,1,success,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,6,3,1,miss_position,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,7,2,1,success,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,8,3,1,miss_position,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,9,2,1,success,,,filmed; video-inferred; no direction called
+S029,2026-11-30,I,,F4,10,3,1,miss_position,,,filmed; video-inferred; no direction called

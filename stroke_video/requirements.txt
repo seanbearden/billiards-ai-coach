@@ -1,0 +1,10 @@
+# Python packages of the run that made the published report (Python 3.13.18, Linux x86-64).
+# Other versions will most likely work, but only these are known to give the same numbers to the last digit.
+numpy==2.5.3
+scipy==1.18.1
+opencv-contrib-python==5.1.0.95    # mediapipe needs the contrib build; the clips are decoded by the FFmpeg inside this wheel
+mediapipe==1.2.3
+pillow==13.0.0.post1
+matplotlib==3.11.2
+# Outside Python: the ffmpeg program on the PATH (6.1.1 in the run; it only reads the sound of the clips), and on Linux
+# the libraries libegl1, libgles2 and libgl1, which mediapipe loads.

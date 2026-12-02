@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "updated": "2026-12-01",
+ "drills": [
+  {
+   "drill": "F2",
+   "skill": "stop shot",
+   "video": [
+    {
+     "session": "S029",
+     "date": "2026-11-30",
+     "shots": 70,
+     "inside_drill": true,
+     "camera": "side view, 4K at 120 fps",
+     "finding": "Seven runs, 70 shots: 32 stops (46%), and every run made 4 or 5. By ladder position: 3 of 3 from 1, 7 of 10 from 2, 13 of 23 from 3, 6 of 22 from 4, 3 of 9 from 5, 0 of 3 from 6. Good stops fall on a line about 2.3 mm lower on the cue ball per position farther back (4.5, 5.4, 8.3, 11.3 mm from positions 2 to 5). All shots scatter 2.6 mm about that line; with a stop window of plus or minus 1.5 mm that predicts 43% stops. Of 38 not-good shots, 18 lie more than 2.5 mm off the line, 14 of them too high. Runs 5 to 7 were hit higher against the line and faster from positions 3 and 4 than the earlier runs, with the same stop rate. Heights read to about 2 mm, speeds to 5 to 10%; compare heights within one ladder position only. From position 4 the hit follows the set height at address (r 0.90, 22 shots): set inside 7 to 9.5 mm below centre 6 of 12 stops, outside 0 of 10 (band found after the fact). The bridge was about 60 mm shorter in runs 5 to 7 (347 to 292 mm at position 3, 398 to 328 mm at position 4) with no change in stops. Seven of 26 not-good stops with a readable stopping point rested within one ball along the line (off to the side).",
+     "source": "stroke-video/2026-11-30_f2"
+    },
+    {
+     "session": "",
+     "date": "2026-11-28",
+     "shots": 13,
+     "inside_drill": false,
+     "camera": "side view, 1080p at 240 fps",
+     "finding": "On the long stop the tip rises 6.6 mm between the set position and contact, so it lands 2.1 mm below centre against a stop window of 2.4 to 3.9 mm. Forward rolls were hit at 1.5 mm low, stops at 3.3 mm (one-sided p 0.032).",
+     "source": "stroke-video report, 2026-11-28 filming"
+    }
+   ],
+   "cue": "Bridge hand about 4 inches closer to the cue ball.",
+   "cue_basis": "His miss spread is the scatter about his own good-stop line, not the line itself; a shorter bridge shortens the lever that turns hand error into tip-height error.",
+   "cue_from_session": "S030",
+   "test": "Position 4 only: at address park the top edge of the tip a fifth of a tip below the equator, the same spot every time (cue line about 8 mm below centre). Read from video: spread of the set height at position 4 (2.0 mm on 22 shots in S029), spread of the hit (3.0 mm), stops (6 of 22). The shorter-bridge test of S029 runs 5 to 7 showed no change (47% against 45%).",
+   "predicted": "Scatter about 0.62 of today's, stops about 64%.",
+   "judge_after_shots": 20,
+   "video_pending": ""
+  },
+  {
+   "drill": "F4",
+   "skill": "draw shot",
+   "video": [
+    {
+     "session": "S029",
+     "date": "2026-11-30",
+     "shots": 20,
+     "inside_drill": true,
+     "camera": "side view, 4K at 120 fps",
+     "finding": "Two runs, 20 shots: 3 of 3 from position 1, 5 of 8 from 2, 0 of 7 from 3, 0 of 2 from 4. Good draws came back 403 to 960 mm from the hit. From position 3 four came back only 79 to 240 mm and one 377 mm (short of the rectangle), one came back 499 mm and was not good (off to the side), one was not readable. They were hit 7 to 10.6 mm low at 3.5 to 4.3 m/s, against 10 to 14 mm at 2.9 to 3.2 m/s for the good draws from position 2. From position 4 both came back under 35 mm. Distances rough, about 10%.",
+     "source": "stroke-video/2026-11-30_f2"
+    },
+    {
+     "session": "",
+     "date": "2026-11-28",
+     "shots": 15,
+     "inside_drill": false,
+     "camera": "side view, 1080p at 240 fps",
+     "finding": "On the long draw the tip hits 8.2 mm below centre against 12.9 mm on the side-pocket draw: 37% less spin, because the cue is still climbing at contact. Head and shoulder rise 16 mm by contact on the long draw (not tied to results).",
+     "source": "stroke-video report, 2026-11-28 filming"
+    }
+   ],
+   "video_pending": "",
+   "cue": "",
+   "cue_basis": "",
+   "cue_from_session": "",
+   "test": "",
+   "predicted": "",
+   "judge_after_shots": 20
+  },
+  {
+   "drill": "F3",
+   "skill": "follow shot",
+   "video": [
+    {
+     "session": "",
+     "date": "2026-11-28",
+     "shots": 7,
+     "inside_drill": false,
+     "camera": "side view, 1080p at 240 fps",
+     "finding": "On the slow follow the tip rises 6.7 mm between the set position and contact (spread 0.5 mm), the same rise as on the long stop.",
+     "source": "stroke-video report, 2026-11-28 filming"
+    }
+   ],
+   "video_pending": "",
+   "cue": "",
+   "cue_basis": "",
+   "cue_from_session": "",
+   "test": "",
+   "predicted": "",
+   "judge_after_shots": 20
+  },
+  {
+   "drill": "F1",
+   "skill": "cut shot",
+   "video": [
+    {
+     "session": "",
+     "date": "2026-11-28",
+     "shots": 10,
+     "inside_drill": false,
+     "camera": "front view from the foot rail",
+     "finding": "Cut aim is centred within 0.1 degree, but the cue turns about 0.5 degree clockwise (seen from above) between the set position and contact, and the tip starts 4 to 5 mm inside of centre.",
+     "source": "stroke-video report, 2026-11-28 filming"
+    }
+   ],
+   "video_pending": "",
+   "cue": "",
+   "cue_basis": "",
+   "cue_from_session": "",
+   "test": "",
+   "predicted": "",
+   "judge_after_shots": 20
+  }
+ ]
+}

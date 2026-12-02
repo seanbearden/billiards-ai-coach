@@ -1,0 +1,151 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S007,2026-09-01,X,,2B,1,4,1,foul,,just barely; scratch,pocket=head-left
+S007,2026-09-01,X,,2B,2,3,1,success,,,pocket=head-left
+S007,2026-09-01,X,,2B,3,4,1,success,,,pocket=head-left
+S007,2026-09-01,X,,2B,4,5,1,miss_pot,,,pocket=head-left
+S007,2026-09-01,X,,2B,5,4,1,success,,just barely,pocket=head-left
+S007,2026-09-01,X,,2B,6,5,1,miss_pot,,,pocket=head-left
+S007,2026-09-01,X,,2B,7,4,1,foul,,scratch,pocket=head-left
+S007,2026-09-01,X,,2B,8,3,1,foul,,scratch,pocket=head-left
+S007,2026-09-01,X,,2B,9,2,1,success,,,pocket=head-left
+S007,2026-09-01,X,,2B,10,3,1,foul,,scratch,pocket=head-left
+S007,2026-09-01,X,,2B,1,2,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,2,3,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,3,4,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,4,5,1,miss_pot,,,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,5,4,1,foul,,scratch,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,6,3,1,foul,,scratch,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,7,2,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,8,3,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,9,4,1,miss_position,,,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,10,3,1,miss_position,,,pocket=head-left; run=2
+S007,2026-09-01,X,,2B,1,2,1,foul,,just barely; scratch,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,2,1,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,3,2,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,4,3,1,miss_position,,,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,5,2,1,foul,,scratch,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,6,1,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,7,2,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,8,3,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,9,4,1,miss_position,,,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,10,3,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,2B,1,4,1,success,,,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,2,5,1,success,,,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,3,6,1,foul,,scratch,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,4,5,1,miss_position,,,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,5,4,1,foul,,scratch,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,6,3,1,success,,,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,7,4,1,foul,,scratch,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,8,3,1,success,,,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,9,4,1,success,,,pocket=head-left; run=4
+S007,2026-09-01,X,,2B,10,5,1,miss_pot,,,pocket=head-left; run=4
+S007,2026-09-01,X,,1C,1,3,1,miss_position,,,pocket=head-left
+S007,2026-09-01,X,,1C,2,2,1,success,,,pocket=head-left
+S007,2026-09-01,X,,1C,3,3,1,success,,,pocket=head-left
+S007,2026-09-01,X,,1C,4,4,1,foul,,scratch,pocket=head-left
+S007,2026-09-01,X,,1C,5,3,1,miss_position,,,pocket=head-left
+S007,2026-09-01,X,,1C,6,2,1,success,,,pocket=head-left
+S007,2026-09-01,X,,1C,7,3,1,success,,,pocket=head-left
+S007,2026-09-01,X,,1C,8,4,1,success,,,pocket=head-left
+S007,2026-09-01,X,,1C,9,5,1,success,,,pocket=head-left
+S007,2026-09-01,X,,1C,10,6,1,miss_position,,,pocket=head-left
+S007,2026-09-01,X,,1C,1,5,1,miss_position,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,2,4,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,3,5,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,4,6,1,miss_position,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,5,5,1,miss_position,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,6,4,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,7,5,1,miss_position,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,8,4,1,success,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,9,5,1,miss_position,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,10,4,1,miss_position,,,pocket=head-left; run=2
+S007,2026-09-01,X,,1C,1,3,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,2,4,1,miss_position,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,3,3,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,4,4,1,miss_position,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,5,3,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,6,4,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,7,5,1,miss_position,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,8,4,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,9,5,1,miss_position,,,pocket=head-left; run=3
+S007,2026-09-01,X,,1C,10,4,1,success,,,pocket=head-left; run=3
+S007,2026-09-01,I,,F5,1,4,1,miss_pot,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,2,3,1,success,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,3,4,1,miss_pot,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,4,3,1,miss_position,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,5,2,1,miss_position,,almost,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,6,1,1,miss_position,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,7,1,1,miss_pot,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,8,1,1,success,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,9,2,1,success,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,10,3,1,miss_position,,,pocket=head-right; cb=toward-head; run=2
+S007,2026-09-01,I,,F5,1,4,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,2,3,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,3,2,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,4,1,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,5,1,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,6,1,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,7,1,1,success,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,8,2,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,9,1,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,10,1,1,miss_position,,,pocket=head-right; cb=toward-head; run=3
+S007,2026-09-01,I,,F5,1,4,1,miss_pot,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,2,3,1,miss_position,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,3,2,1,miss_position,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,4,2,1,miss_position,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,5,1,1,miss_pot,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,6,1,1,miss_position,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,7,1,1,miss_position,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,8,1,1,miss_position,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,9,1,1,success,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,10,2,1,miss_pot,,,pocket=head-right; cb=toward-head; deviation=tracker-error shot 4 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,1,4,1,success,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,2,5,1,miss_position,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,3,4,1,success,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,4,5,1,miss_pot,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,5,4,1,miss_pot,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,6,3,1,miss_position,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,7,3,1,miss_pot,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,8,2,1,success,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,9,3,1,miss_pot,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,I,,F5,10,2,1,success,,,pocket=head-right; cb=toward-head; run=4; deviation=tracker-error shots 7-10 attempted one position high vs rule; unscored by ruling S007
+S007,2026-09-01,X,,S3B,1,1,1,success,4,CR CZ BP AS,clinic Station 3 break
+S007,2026-09-01,X,,S3B,2,2,1,success,1,SP,clinic Station 3 break
+S007,2026-09-01,X,,S3B,3,3,1,success,1,BP,clinic Station 3 break
+S007,2026-09-01,X,,S3B,4,4,1,miss_pot,0,,clinic Station 3 break
+S007,2026-09-01,X,,S3B,5,5,1,success,1,CR,clinic Station 3 break
+S007,2026-09-01,X,,S3B,6,6,1,success,2,CR BP,clinic Station 3 break
+S007,2026-09-01,X,,S3B,7,7,1,success,4,CR BP AS SP,clinic Station 3 break
+S007,2026-09-01,X,,S3B,8,8,1,success,3,CR BP AS,clinic Station 3 break
+S007,2026-09-01,X,,S3B,9,9,1,success,2,CR SP,clinic Station 3 break
+S007,2026-09-01,X,,S3B,10,10,1,success,3,CR BP AS,clinic Station 3 break
+S007,2026-09-01,X,,S3B,1,1,1,success,5,CR CZ AS SP NR,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,2,2,1,success,2,CR AS,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,3,3,1,success,4,CR AS SP NR,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,4,4,1,success,2,CR SP,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,5,5,1,success,2,CR AS,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,6,6,1,success,4,CR CZ BP SP,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,7,7,1,success,3,CR SP AS,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,8,8,1,success,5,CR CZ SP AS NR,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,9,9,1,success,4,CZ BP CR AS,clinic Station 3 break; run=2
+S007,2026-09-01,X,,S3B,10,10,1,success,5,CR CZ SP NR AS,clinic Station 3 break; run=2
+S007,2026-09-01,X,,GH9,1,1,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,2,2,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,3,3,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,4,4,1,miss_pot,0,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,5,5,1,miss_pot,0,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,6,6,1,miss_pot,2,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,7,7,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,8,8,1,miss_pot,2,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,9,9,1,success,4,remove=6,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,10,10,1,miss_pot,1,remove=5,"9-ball ghost, lowest removed, 9 respots"
+S007,2026-09-01,X,,GH9,1,1,1,miss_pot,0,remove=6,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,2,2,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,3,3,1,miss_pot,2,remove=6,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,4,4,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,5,5,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,6,6,1,success,4,remove=6,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,7,7,1,miss_pot,1,remove=5,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,8,8,1,miss_pot,2,remove=5,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,9,9,1,miss_pot,1,remove=5,"9-ball ghost, lowest removed, 9 respots; run=2"
+S007,2026-09-01,X,,GH9,10,10,1,miss_pot,1,remove=5,"9-ball ghost, lowest removed, 9 respots; run=2"

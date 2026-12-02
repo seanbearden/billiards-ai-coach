@@ -1,0 +1,91 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S013,2026-11-01,II,M,S8,1,1,1,success,,,pocket=head-right
+S013,2026-11-01,II,M,S8,2,2,1,success,,,pocket=head-right
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,,pocket=head-right
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right
+S013,2026-11-01,II,M,S8,1,1,1,miss_pot,,,pocket=head-right; run=2
+S013,2026-11-01,II,M,S8,2,2,1,success,,,pocket=head-right; run=2
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,,pocket=head-right; run=2
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right; run=2
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=2
+S013,2026-11-01,II,M,S8,1,1,1,miss_pot,,,pocket=head-right; run=3
+S013,2026-11-01,II,M,S8,2,2,1,miss_pot,,,pocket=head-right; run=3
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,,pocket=head-right; run=3
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right; run=3
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=3
+S013,2026-11-01,II,M,S8,1,1,1,miss_pot,,,pocket=head-right; run=4
+S013,2026-11-01,II,M,S8,2,2,1,success,,,pocket=head-right; run=4
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,,pocket=head-right; run=4
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right; run=4
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=4
+S013,2026-11-01,II,M,S8,1,1,1,success,,,pocket=head-right; run=5
+S013,2026-11-01,II,M,S8,2,2,1,miss_pot,,,pocket=head-right; run=5
+S013,2026-11-01,II,M,S8,3,3,1,success,,,pocket=head-right; run=5
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right; run=5
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=5
+S013,2026-11-01,II,M,S8,1,1,1,success,,,pocket=head-right; run=6
+S013,2026-11-01,II,M,S8,2,2,1,success,,,pocket=head-right; run=6
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,,pocket=head-right; run=6
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right; run=6
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=6
+S013,2026-11-01,II,M,S8,1,1,1,success,,,pocket=head-right; run=7
+S013,2026-11-01,II,M,S8,2,2,1,miss_pot,,,pocket=head-right; run=7
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,,pocket=head-right; run=7
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right; run=7
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=7
+S013,2026-11-01,II,M,S8,1,1,1,success,,,pocket=head-right; run=8
+S013,2026-11-01,II,M,S8,2,2,1,miss_pot,,,pocket=head-right; run=8
+S013,2026-11-01,II,M,S8,3,3,1,success,,,pocket=head-right; run=8
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right; run=8
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=8
+S013,2026-11-01,II,M,S8,1,1,1,success,,,pocket=head-right; run=9
+S013,2026-11-01,II,M,S8,2,2,1,success,,,pocket=head-right; run=9
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,,pocket=head-right; run=9
+S013,2026-11-01,II,M,S8,4,4,1,success,,,pocket=head-right; run=9
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=9
+S013,2026-11-01,II,M,S8,1,1,1,miss_pot,,,pocket=head-right; run=10
+S013,2026-11-01,II,M,S8,2,2,1,success,,,pocket=head-right; run=10
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,,pocket=head-right; run=10
+S013,2026-11-01,II,M,S8,4,4,1,miss_pot,,,pocket=head-right; run=10
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,,pocket=head-right; run=10
+S013,2026-11-01,II,M,S8,1,5,1,miss_pot,,right,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,2,5,1,miss_pot,,right,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,3,5,1,miss_pot,,right closer,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,4,5,1,miss_pot,,left far over correction,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,right closest yet,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,6,5,1,success,,,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,7,5,1,miss_pot,,right,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,8,5,1,miss_pot,,left,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,9,5,1,miss_pot,,right,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,10,5,1,miss_pot,,right,pocket=head-right; run=11; unscored; blocked; ball-5 block
+S013,2026-11-01,II,M,S8,1,5,1,success,,chalk center/slightly right,pocket=head-right; run=12; unscored; blocked; ball-5 chalk-mark test
+S013,2026-11-01,II,M,S8,2,5,1,miss_pot,,right chalk right,pocket=head-right; run=12; unscored; blocked; ball-5 chalk-mark test
+S013,2026-11-01,II,M,S8,3,5,1,miss_pot,,right chalk right,pocket=head-right; run=12; unscored; blocked; ball-5 chalk-mark test
+S013,2026-11-01,II,M,S8,4,5,1,miss_pot,,right chalk center bad aim,pocket=head-right; run=12; unscored; blocked; ball-5 chalk-mark test
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,right chalk slightly right hop,pocket=head-right; run=12; unscored; blocked; ball-5 chalk-mark test
+S013,2026-11-01,II,M,S8,1,5,1,miss_pot,,right chalk center,pocket=head-right; run=13; unscored; blocked; ball-5 aim-left half-speed
+S013,2026-11-01,II,M,S8,2,5,1,miss_pot,,left (direction provisional),pocket=head-right; run=13; unscored; blocked; ball-5 aim-left half-speed
+S013,2026-11-01,II,M,S8,3,5,1,miss_pot,,far right (direction provisional),pocket=head-right; run=13; unscored; blocked; ball-5 aim-left half-speed
+S013,2026-11-01,II,M,S8,4,5,1,miss_pot,,right (direction provisional),pocket=head-right; run=13; unscored; blocked; ball-5 aim-left half-speed
+S013,2026-11-01,II,M,S8,5,5,1,miss_pot,,right (direction provisional),pocket=head-right; run=13; unscored; blocked; ball-5 aim-left half-speed
+S013,2026-11-01,II,M,S8,1,3,1,miss_pot,,right,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,2,3,1,success,,,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,3,3,1,miss_pot,,right,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,4,3,1,miss_pot,,left,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,5,3,1,miss_pot,,right,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,6,3,1,miss_pot,,left,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,7,3,1,miss_pot,,left,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,8,3,1,miss_pot,,right short,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,9,3,1,success,,,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,II,M,S8,10,3,1,miss_pot,,right barely,pocket=head-right; run=14; unscored; blocked; ball-3 block
+S013,2026-11-01,I,,F4,1,4,1,miss_position,,,pocket=head-left
+S013,2026-11-01,I,,F4,2,3,1,miss_position,,,pocket=head-left
+S013,2026-11-01,I,,F4,3,2,1,miss_position,,,pocket=head-left
+S013,2026-11-01,I,,F4,4,1,1,miss_position,,,pocket=head-left
+S013,2026-11-01,I,,F4,5,1,1,miss_position,,,pocket=head-left
+S013,2026-11-01,I,,F4,6,1,1,success,,,pocket=head-left
+S013,2026-11-01,I,,F4,7,2,1,miss_position,,,pocket=head-left
+S013,2026-11-01,I,,F4,8,1,1,success,,,pocket=head-left
+S013,2026-11-01,I,,F4,9,2,1,miss_position,,,pocket=head-left
+S013,2026-11-01,I,,F4,10,1,1,miss_position,,,pocket=head-left

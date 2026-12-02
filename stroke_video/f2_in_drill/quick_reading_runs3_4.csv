@@ -1,0 +1,21 @@
+run,n,ladder_position,cue_line_below_centre_mm,ball_speed_m_s,outcome_inferred_from_next_setup,note
+3,1,4,9.5,3.7,good,
+3,2,5,8.5,4.0,not good,
+3,3,4,7.5,4.4,good,
+3,4,5,11,4.2,good,
+3,5,6,12,4.7,not good,
+3,6,5,9.5,4.3,not good,height read as 9 to 10
+3,7,4,14.5,3.3,not good,
+3,8,3,6.5,4.1,good,
+3,9,4,10,4.2,not good,
+3,10,3,6.5,3.9,good,confirmed good by the player 2026-12-01T05:12Z
+4,1,4,11,4.5,not good,height read as 10.5 to 11.5
+4,2,3,8,3.5,good,
+4,3,4,13.5,3.6,not good,
+4,4,3,4,3.9,good,
+4,5,4,8.5,4.1,good,
+4,6,5,6,4.3,not good,read by eye; a person crossed behind the ball
+4,7,4,2.5,4.0,not good,
+4,8,3,2.5,3.8,not good,
+4,9,2,2,2.8,not good,
+4,10,1,6.5,1.5,good,confirmed good by the player 2026-12-01T05:12Z

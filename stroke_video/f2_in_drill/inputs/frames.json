@@ -1,0 +1,2423 @@
+[
+ {
+  "file": "frames/F2_r1_s01.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 1,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 9.1,
+  "ball_centre_px": [
+   639.5,
+   100.0
+  ],
+  "ball_radius_px": 32.6,
+  "ball_half_height_px": 33.0,
+  "cue_line_px": [
+   [
+    433.0,
+    98.0
+   ],
+   [
+    607.0,
+    110.4
+   ]
+  ],
+  "mm_per_px": 0.8774,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r1_s02.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 2,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 4.3,
+  "ball_centre_px": [
+   639.8,
+   100.3
+  ],
+  "ball_radius_px": 35.6,
+  "ball_half_height_px": 35.7,
+  "cue_line_px": [
+   [
+    430.1,
+    95.4
+   ],
+   [
+    604.1,
+    105.5
+   ]
+  ],
+  "mm_per_px": 0.8018,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r1_s03.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 3,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 3.4,
+  "ball_centre_px": [
+   639.8,
+   100.2
+  ],
+  "ball_radius_px": 40.4,
+  "ball_half_height_px": 37.8,
+  "cue_line_px": [
+   [
+    425.3,
+    94.3
+   ],
+   [
+    599.3,
+    104.6
+   ]
+  ],
+  "mm_per_px": 0.7065,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r1_s04.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 4,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 3.9,
+  "ball_centre_px": [
+   640.2,
+   99.8
+  ],
+  "ball_radius_px": 39.2,
+  "ball_half_height_px": 38.2,
+  "cue_line_px": [
+   [
+    427.0,
+    99.7
+   ],
+   [
+    601.0,
+    105.1
+   ]
+  ],
+  "mm_per_px": 0.7291,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r1_s05.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 5,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 5.4,
+  "ball_centre_px": [
+   639.6,
+   100.1
+  ],
+  "ball_radius_px": 43.6,
+  "ball_half_height_px": 40.9,
+  "cue_line_px": [
+   [
+    422.0,
+    98.3
+   ],
+   [
+    596.0,
+    107.8
+   ]
+  ],
+  "mm_per_px": 0.6552,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r1_s06.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 6,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 7.8,
+  "ball_centre_px": [
+   639.7,
+   100.3
+  ],
+  "ball_radius_px": 42.7,
+  "ball_half_height_px": 41.7,
+  "cue_line_px": [
+   [
+    423.0,
+    102.9
+   ],
+   [
+    597.0,
+    111.8
+   ]
+  ],
+  "mm_per_px": 0.6692,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r1_s07.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 7,
+  "position": 2,
+  "outcome": "not good",
+  "height_mm": 5.4,
+  "ball_centre_px": [
+   640.5,
+   99.8
+  ],
+  "ball_radius_px": 46.3,
+  "ball_half_height_px": 45.2,
+  "cue_line_px": [
+   [
+    420.1,
+    100.8
+   ],
+   [
+    594.1,
+    108.8
+   ]
+  ],
+  "mm_per_px": 0.6166,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r1_s08.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 8,
+  "position": 1,
+  "outcome": "good",
+  "height_mm": 6.2,
+  "ball_centre_px": [
+   701.4,
+   100.5
+  ],
+  "ball_radius_px": 44.1,
+  "ball_half_height_px": 40.5,
+  "cue_line_px": [
+   [
+    483.3,
+    101.2
+   ],
+   [
+    657.3,
+    109.3
+   ]
+  ],
+  "mm_per_px": 0.6484,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r1_s09.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 9,
+  "position": 2,
+  "outcome": "not good",
+  "height_mm": 7.9,
+  "ball_centre_px": [
+   640.2,
+   100.1
+  ],
+  "ball_radius_px": 39.9,
+  "ball_half_height_px": 37.9,
+  "cue_line_px": [
+   [
+    426.2,
+    101.1
+   ],
+   [
+    600.2,
+    110.5
+   ]
+  ],
+  "mm_per_px": 0.716,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r1_s10.jpg",
+  "drill": "F2",
+  "run": 1,
+  "n": 10,
+  "position": 1,
+  "outcome": "good",
+  "height_mm": 5.0,
+  "ball_centre_px": [
+   639.9,
+   100.2
+  ],
+  "ball_radius_px": 41.2,
+  "ball_half_height_px": 37.8,
+  "cue_line_px": [
+   [
+    424.7,
+    98.8
+   ],
+   [
+    598.7,
+    106.7
+   ]
+  ],
+  "mm_per_px": 0.6935,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r2_s01.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 1,
+  "position": 4,
+  "outcome": "good",
+  "height_mm": 9.7,
+  "ball_centre_px": [
+   639.8,
+   99.6
+  ],
+  "ball_radius_px": 29.1,
+  "ball_half_height_px": 29.4,
+  "cue_line_px": [
+   [
+    436.7,
+    97.6
+   ],
+   [
+    610.7,
+    109.6
+   ]
+  ],
+  "mm_per_px": 0.9821,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r2_s02.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 2,
+  "position": 5,
+  "outcome": "good",
+  "height_mm": 12.2,
+  "ball_centre_px": [
+   640.1,
+   99.8
+  ],
+  "ball_radius_px": 29.7,
+  "ball_half_height_px": 30.2,
+  "cue_line_px": [
+   [
+    436.4,
+    102.0
+   ],
+   [
+    610.4,
+    112.6
+   ]
+  ],
+  "mm_per_px": 0.9624,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r2_s03.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 3,
+  "position": 6,
+  "outcome": "not good",
+  "height_mm": 11.1,
+  "ball_centre_px": [
+   639.7,
+   99.9
+  ],
+  "ball_radius_px": 29.4,
+  "ball_half_height_px": 31.1,
+  "cue_line_px": [
+   [
+    436.3,
+    99.9
+   ],
+   [
+    610.3,
+    111.9
+   ]
+  ],
+  "mm_per_px": 0.9721,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r2_s04.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 4,
+  "position": 5,
+  "outcome": "not good",
+  "height_mm": 5.6,
+  "ball_centre_px": [
+   640.1,
+   100.3
+  ],
+  "ball_radius_px": 32.1,
+  "ball_half_height_px": 33.7,
+  "cue_line_px": [
+   [
+    433.9,
+    99.4
+   ],
+   [
+    607.9,
+    106.8
+   ]
+  ],
+  "mm_per_px": 0.8896,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r2_s05.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 5,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 6.4,
+  "ball_centre_px": [
+   639.9,
+   99.7
+  ],
+  "ball_radius_px": 37.8,
+  "ball_half_height_px": 38.3,
+  "cue_line_px": [
+   [
+    428.1,
+    97.5
+   ],
+   [
+    602.1,
+    108.3
+   ]
+  ],
+  "mm_per_px": 0.7561,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r2_s06.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 6,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 4.0,
+  "ball_centre_px": [
+   640.0,
+   99.6
+  ],
+  "ball_radius_px": 38.4,
+  "ball_half_height_px": 38.4,
+  "cue_line_px": [
+   [
+    427.6,
+    94.0
+   ],
+   [
+    601.6,
+    105.1
+   ]
+  ],
+  "mm_per_px": 0.745,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r2_s07.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 7,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 3.9,
+  "ball_centre_px": [
+   640.2,
+   100.3
+  ],
+  "ball_radius_px": 40.5,
+  "ball_half_height_px": 37.7,
+  "cue_line_px": [
+   [
+    425.7,
+    97.2
+   ],
+   [
+    599.7,
+    105.2
+   ]
+  ],
+  "mm_per_px": 0.7059,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r2_s08.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 8,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 7.0,
+  "ball_centre_px": [
+   640.2,
+   100.3
+  ],
+  "ball_radius_px": 35.6,
+  "ball_half_height_px": 34.7,
+  "cue_line_px": [
+   [
+    430.6,
+    101.1
+   ],
+   [
+    604.6,
+    108.7
+   ]
+  ],
+  "mm_per_px": 0.8034,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r2_s09.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 9,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 5.5,
+  "ball_centre_px": [
+   640.2,
+   100.0
+  ],
+  "ball_radius_px": 33.5,
+  "ball_half_height_px": 32.0,
+  "cue_line_px": [
+   [
+    432.7,
+    98.0
+   ],
+   [
+    606.7,
+    106.1
+   ]
+  ],
+  "mm_per_px": 0.8527,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r2_s10.jpg",
+  "drill": "F2",
+  "run": 2,
+  "n": 10,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 6.4,
+  "ball_centre_px": [
+   640.3,
+   100.2
+  ],
+  "ball_radius_px": 32.8,
+  "ball_half_height_px": 31.8,
+  "cue_line_px": [
+   [
+    433.5,
+    100.0
+   ],
+   [
+    607.5,
+    107.2
+   ]
+  ],
+  "mm_per_px": 0.8713,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s01.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 1,
+  "position": 4,
+  "outcome": "good",
+  "height_mm": 9.7,
+  "ball_centre_px": [
+   640.4,
+   99.7
+  ],
+  "ball_radius_px": 28.5,
+  "ball_half_height_px": 29.3,
+  "cue_line_px": [
+   [
+    437.9,
+    98.0
+   ],
+   [
+    611.9,
+    109.6
+   ]
+  ],
+  "mm_per_px": 1.0031,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s02.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 2,
+  "position": 5,
+  "outcome": "not good",
+  "height_mm": 8.4,
+  "ball_centre_px": [
+   639.5,
+   100.2
+  ],
+  "ball_radius_px": 29.2,
+  "ball_half_height_px": 29.8,
+  "cue_line_px": [
+   [
+    436.3,
+    100.0
+   ],
+   [
+    610.3,
+    109.0
+   ]
+  ],
+  "mm_per_px": 0.9772,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s03.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 3,
+  "position": 4,
+  "outcome": "good",
+  "height_mm": 7.7,
+  "ball_centre_px": [
+   640.1,
+   99.6
+  ],
+  "ball_radius_px": 27.8,
+  "ball_half_height_px": 30.4,
+  "cue_line_px": [
+   [
+    438.3,
+    97.9
+   ],
+   [
+    612.3,
+    107.8
+   ]
+  ],
+  "mm_per_px": 1.0282,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s04.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 4,
+  "position": 5,
+  "outcome": "good",
+  "height_mm": 11.0,
+  "ball_centre_px": [
+   639.9,
+   100.1
+  ],
+  "ball_radius_px": 30.1,
+  "ball_half_height_px": 30.9,
+  "cue_line_px": [
+   [
+    435.8,
+    101.1
+   ],
+   [
+    609.8,
+    112.0
+   ]
+  ],
+  "mm_per_px": 0.9506,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s05.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 5,
+  "position": 6,
+  "outcome": "not good",
+  "height_mm": 12.0,
+  "ball_centre_px": [
+   640.5,
+   99.9
+  ],
+  "ball_radius_px": 30.5,
+  "ball_half_height_px": 31.1,
+  "cue_line_px": [
+   [
+    436.0,
+    101.9
+   ],
+   [
+    610.0,
+    113.1
+   ]
+  ],
+  "mm_per_px": 0.9382,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s06.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 6,
+  "position": 5,
+  "outcome": "not good",
+  "height_mm": 9.9,
+  "ball_centre_px": [
+   639.6,
+   99.8
+  ],
+  "ball_radius_px": 30.6,
+  "ball_half_height_px": 32.2,
+  "cue_line_px": [
+   [
+    435.0,
+    101.0
+   ],
+   [
+    609.0,
+    110.8
+   ]
+  ],
+  "mm_per_px": 0.9334,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s07.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 7,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 14.4,
+  "ball_centre_px": [
+   639.9,
+   100.4
+  ],
+  "ball_radius_px": 30.2,
+  "ball_half_height_px": 30.6,
+  "cue_line_px": [
+   [
+    435.6,
+    103.7
+   ],
+   [
+    609.6,
+    115.8
+   ]
+  ],
+  "mm_per_px": 0.9446,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s08.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 8,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 6.7,
+  "ball_centre_px": [
+   640.5,
+   100.5
+  ],
+  "ball_radius_px": 30.6,
+  "ball_half_height_px": 29.5,
+  "cue_line_px": [
+   [
+    435.8,
+    99.0
+   ],
+   [
+    609.8,
+    108.0
+   ]
+  ],
+  "mm_per_px": 0.9336,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s09.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 9,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 10.0,
+  "ball_centre_px": [
+   640.3,
+   100.3
+  ],
+  "ball_radius_px": 29.6,
+  "ball_half_height_px": 29.7,
+  "cue_line_px": [
+   [
+    436.7,
+    98.8
+   ],
+   [
+    610.7,
+    110.7
+   ]
+  ],
+  "mm_per_px": 0.9637,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r3_s10.jpg",
+  "drill": "F2",
+  "run": 3,
+  "n": 10,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 6.7,
+  "ball_centre_px": [
+   640.0,
+   99.7
+  ],
+  "ball_radius_px": 30.3,
+  "ball_half_height_px": 29.3,
+  "cue_line_px": [
+   [
+    435.8,
+    97.8
+   ],
+   [
+    609.8,
+    107.1
+   ]
+  ],
+  "mm_per_px": 0.9445,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s01.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 1,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 11.6,
+  "ball_centre_px": [
+   640.4,
+   99.6
+  ],
+  "ball_radius_px": 31.4,
+  "ball_half_height_px": 33.4,
+  "cue_line_px": [
+   [
+    435.0,
+    103.0
+   ],
+   [
+    609.0,
+    113.2
+   ]
+  ],
+  "mm_per_px": 0.9094,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s02.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 2,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 8.2,
+  "ball_centre_px": [
+   640.4,
+   100.2
+  ],
+  "ball_radius_px": 33.8,
+  "ball_half_height_px": 32.8,
+  "cue_line_px": [
+   [
+    432.6,
+    100.5
+   ],
+   [
+    606.6,
+    109.5
+   ]
+  ],
+  "mm_per_px": 0.8451,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s03.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 3,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 13.4,
+  "ball_centre_px": [
+   640.1,
+   100.5
+  ],
+  "ball_radius_px": 32.5,
+  "ball_half_height_px": 33.5,
+  "cue_line_px": [
+   [
+    433.5,
+    105.4
+   ],
+   [
+    607.5,
+    116.2
+   ]
+  ],
+  "mm_per_px": 0.8789,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s04.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 4,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 4.1,
+  "ball_centre_px": [
+   640.3,
+   100.3
+  ],
+  "ball_radius_px": 33.7,
+  "ball_half_height_px": 32.7,
+  "cue_line_px": [
+   [
+    432.7,
+    98.2
+   ],
+   [
+    606.7,
+    104.9
+   ]
+  ],
+  "mm_per_px": 0.8492,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s05.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 5,
+  "position": 4,
+  "outcome": "good",
+  "height_mm": 8.7,
+  "ball_centre_px": [
+   640.3,
+   99.9
+  ],
+  "ball_radius_px": 33.4,
+  "ball_half_height_px": 33.1,
+  "cue_line_px": [
+   [
+    432.9,
+    98.8
+   ],
+   [
+    606.9,
+    109.9
+   ]
+  ],
+  "mm_per_px": 0.8548,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s06.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 6,
+  "position": 5,
+  "outcome": "not good",
+  "height_mm": 6.0,
+  "ball_centre_px": [
+   639.6,
+   100.1
+  ],
+  "ball_radius_px": 33.0,
+  "ball_half_height_px": 34.9,
+  "cue_line_px": null,
+  "mm_per_px": 0.8656,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s07.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 7,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 2.6,
+  "ball_centre_px": [
+   639.8,
+   99.9
+  ],
+  "ball_radius_px": 33.2,
+  "ball_half_height_px": 33.1,
+  "cue_line_px": [
+   [
+    432.6,
+    92.8
+   ],
+   [
+    606.6,
+    103.0
+   ]
+  ],
+  "mm_per_px": 0.86,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r4_s08.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 8,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 2.6,
+  "ball_centre_px": [
+   639.7,
+   99.8
+  ],
+  "ball_radius_px": 33.9,
+  "ball_half_height_px": 33.2,
+  "cue_line_px": [
+   [
+    431.8,
+    95.3
+   ],
+   [
+    605.8,
+    102.8
+   ]
+  ],
+  "mm_per_px": 0.8428,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s09.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 9,
+  "position": 2,
+  "outcome": "not good",
+  "height_mm": 1.8,
+  "ball_centre_px": [
+   639.8,
+   99.7
+  ],
+  "ball_radius_px": 34.3,
+  "ball_half_height_px": 32.3,
+  "cue_line_px": [
+   [
+    431.5,
+    91.1
+   ],
+   [
+    605.5,
+    101.6
+   ]
+  ],
+  "mm_per_px": 0.8321,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r4_s10.jpg",
+  "drill": "F2",
+  "run": 4,
+  "n": 10,
+  "position": 1,
+  "outcome": "good",
+  "height_mm": 6.3,
+  "ball_centre_px": [
+   639.5,
+   100.0
+  ],
+  "ball_radius_px": 34.7,
+  "ball_half_height_px": 32.0,
+  "cue_line_px": [
+   [
+    430.9,
+    96.7
+   ],
+   [
+    604.9,
+    107.0
+   ]
+  ],
+  "mm_per_px": 0.8246,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r5_s01.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 1,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 4.3,
+  "ball_centre_px": [
+   639.8,
+   99.8
+  ],
+  "ball_radius_px": 29.4,
+  "ball_half_height_px": 29.2,
+  "cue_line_px": [
+   [
+    436.4,
+    93.9
+   ],
+   [
+    610.4,
+    104.2
+   ]
+  ],
+  "mm_per_px": 0.972,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s02.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 2,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 7.0,
+  "ball_centre_px": [
+   639.8,
+   100.5
+  ],
+  "ball_radius_px": 29.7,
+  "ball_half_height_px": 29.5,
+  "cue_line_px": [
+   [
+    436.1,
+    95.3
+   ],
+   [
+    610.1,
+    107.7
+   ]
+  ],
+  "mm_per_px": 0.9616,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s03.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 3,
+  "position": 4,
+  "outcome": "good",
+  "height_mm": 9.1,
+  "ball_centre_px": [
+   640.5,
+   99.8
+  ],
+  "ball_radius_px": 28.7,
+  "ball_half_height_px": 29.2,
+  "cue_line_px": [
+   [
+    437.8,
+    98.1
+   ],
+   [
+    611.8,
+    109.1
+   ]
+  ],
+  "mm_per_px": 0.9961,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s04.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 4,
+  "position": 5,
+  "outcome": "good",
+  "height_mm": 10.9,
+  "ball_centre_px": [
+   640.2,
+   100.3
+  ],
+  "ball_radius_px": 29.3,
+  "ball_half_height_px": 30.7,
+  "cue_line_px": [
+   [
+    437.0,
+    100.9
+   ],
+   [
+    611.0,
+    112.1
+   ]
+  ],
+  "mm_per_px": 0.9757,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s05.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 5,
+  "position": 6,
+  "outcome": "not good",
+  "height_mm": 7.8,
+  "ball_centre_px": [
+   639.5,
+   99.6
+  ],
+  "ball_radius_px": 30.1,
+  "ball_half_height_px": 30.4,
+  "cue_line_px": [
+   [
+    435.4,
+    97.5
+   ],
+   [
+    609.4,
+    107.9
+   ]
+  ],
+  "mm_per_px": 0.9497,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s06.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 6,
+  "position": 5,
+  "outcome": "not good",
+  "height_mm": 3.0,
+  "ball_centre_px": [
+   640.4,
+   99.6
+  ],
+  "ball_radius_px": 29.9,
+  "ball_half_height_px": 30.4,
+  "cue_line_px": [
+   [
+    436.4,
+    96.7
+   ],
+   [
+    610.4,
+    102.9
+   ]
+  ],
+  "mm_per_px": 0.9543,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s07.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 7,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 4.5,
+  "ball_centre_px": [
+   640.2,
+   100.1
+  ],
+  "ball_radius_px": 28.8,
+  "ball_half_height_px": 29.9,
+  "cue_line_px": [
+   [
+    437.4,
+    94.6
+   ],
+   [
+    611.4,
+    104.7
+   ]
+  ],
+  "mm_per_px": 0.993,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s08.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 8,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 4.8,
+  "ball_centre_px": [
+   640.3,
+   99.6
+  ],
+  "ball_radius_px": 29.9,
+  "ball_half_height_px": 29.4,
+  "cue_line_px": [
+   [
+    436.4,
+    97.1
+   ],
+   [
+    610.4,
+    104.4
+   ]
+  ],
+  "mm_per_px": 0.9571,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s09.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 9,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 3.9,
+  "ball_centre_px": [
+   640.5,
+   99.7
+  ],
+  "ball_radius_px": 30.8,
+  "ball_half_height_px": 29.3,
+  "cue_line_px": [
+   [
+    435.7,
+    98.1
+   ],
+   [
+    609.7,
+    103.8
+   ]
+  ],
+  "mm_per_px": 0.9274,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r5_s10.jpg",
+  "drill": "F2",
+  "run": 5,
+  "n": 10,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 3.8,
+  "ball_centre_px": [
+   639.8,
+   99.6
+  ],
+  "ball_radius_px": 30.1,
+  "ball_half_height_px": 29.4,
+  "cue_line_px": [
+   [
+    435.7,
+    96.4
+   ],
+   [
+    609.7,
+    103.5
+   ]
+  ],
+  "mm_per_px": 0.9493,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r6_s01.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 1,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 8.8,
+  "ball_centre_px": [
+   639.6,
+   100.2
+  ],
+  "ball_radius_px": 29.6,
+  "ball_half_height_px": 29.8,
+  "cue_line_px": [
+   [
+    436.0,
+    97.2
+   ],
+   [
+    610.0,
+    109.4
+   ]
+  ],
+  "mm_per_px": 0.9655,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r6_s02.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 2,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 1.6,
+  "ball_centre_px": [
+   639.9,
+   99.6
+  ],
+  "ball_radius_px": 30.2,
+  "ball_half_height_px": 29.4,
+  "cue_line_px": [
+   [
+    435.7,
+    95.3
+   ],
+   [
+    609.7,
+    101.2
+   ]
+  ],
+  "mm_per_px": 0.9476,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r6_s03.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 3,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 5.5,
+  "ball_centre_px": [
+   640.0,
+   99.7
+  ],
+  "ball_radius_px": 31.1,
+  "ball_half_height_px": 29.3,
+  "cue_line_px": [
+   [
+    434.9,
+    95.0
+   ],
+   [
+    608.9,
+    105.2
+   ]
+  ],
+  "mm_per_px": 0.9178,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r6_s04.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 4,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 2.1,
+  "ball_centre_px": [
+   639.8,
+   100.3
+  ],
+  "ball_radius_px": 30.2,
+  "ball_half_height_px": 29.7,
+  "cue_line_px": [
+   [
+    435.7,
+    94.4
+   ],
+   [
+    609.7,
+    102.4
+   ]
+  ],
+  "mm_per_px": 0.9468,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r6_s05.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 5,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 3.6,
+  "ball_centre_px": [
+   640.0,
+   99.8
+  ],
+  "ball_radius_px": 30.9,
+  "ball_half_height_px": 29.2,
+  "cue_line_px": [
+   [
+    435.2,
+    96.9
+   ],
+   [
+    609.2,
+    103.3
+   ]
+  ],
+  "mm_per_px": 0.9249,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F2_r6_s06.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 6,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 5.2,
+  "ball_centre_px": [
+   640.3,
+   100.4
+  ],
+  "ball_radius_px": 29.1,
+  "ball_half_height_px": 29.6,
+  "cue_line_px": [
+   [
+    437.2,
+    100.1
+   ],
+   [
+    611.2,
+    105.8
+   ]
+  ],
+  "mm_per_px": 0.9824,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r6_s07.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 7,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 8.5,
+  "ball_centre_px": [
+   640.4,
+   99.6
+  ],
+  "ball_radius_px": 29.7,
+  "ball_half_height_px": 30.4,
+  "cue_line_px": [
+   [
+    436.7,
+    96.9
+   ],
+   [
+    610.7,
+    108.6
+   ]
+  ],
+  "mm_per_px": 0.9636,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r6_s08.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 8,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 5.2,
+  "ball_centre_px": [
+   639.9,
+   100.4
+  ],
+  "ball_radius_px": 30.1,
+  "ball_half_height_px": 29.6,
+  "cue_line_px": [
+   [
+    435.7,
+    96.5
+   ],
+   [
+    609.7,
+    105.9
+   ]
+  ],
+  "mm_per_px": 0.9479,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r6_s09.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 9,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 9.9,
+  "ball_centre_px": [
+   640.3,
+   100.3
+  ],
+  "ball_radius_px": 29.4,
+  "ball_half_height_px": 30.7,
+  "cue_line_px": [
+   [
+    436.9,
+    99.5
+   ],
+   [
+    610.9,
+    111.0
+   ]
+  ],
+  "mm_per_px": 0.9716,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r6_s10.jpg",
+  "drill": "F2",
+  "run": 6,
+  "n": 10,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 5.3,
+  "ball_centre_px": [
+   639.5,
+   99.6
+  ],
+  "ball_radius_px": 30.0,
+  "ball_half_height_px": 29.4,
+  "cue_line_px": [
+   [
+    435.5,
+    96.9
+   ],
+   [
+    609.5,
+    105.0
+   ]
+  ],
+  "mm_per_px": 0.9525,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s01.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 1,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 3.0,
+  "ball_centre_px": [
+   640.2,
+   99.7
+  ],
+  "ball_radius_px": 37.4,
+  "ball_half_height_px": 38.3,
+  "cue_line_px": [
+   [
+    428.8,
+    96.0
+   ],
+   [
+    602.8,
+    103.7
+   ]
+  ],
+  "mm_per_px": 0.7639,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s02.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 2,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 2.4,
+  "ball_centre_px": [
+   640.1,
+   99.7
+  ],
+  "ball_radius_px": 38.4,
+  "ball_half_height_px": 37.3,
+  "cue_line_px": [
+   [
+    427.7,
+    95.7
+   ],
+   [
+    601.7,
+    102.8
+   ]
+  ],
+  "mm_per_px": 0.7447,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s03.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 3,
+  "position": 4,
+  "outcome": "good",
+  "height_mm": 5.5,
+  "ball_centre_px": [
+   640.1,
+   99.5
+  ],
+  "ball_radius_px": 38.0,
+  "ball_half_height_px": 38.5,
+  "cue_line_px": [
+   [
+    428.2,
+    96.7
+   ],
+   [
+    602.2,
+    107.0
+   ]
+  ],
+  "mm_per_px": 0.7529,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s04.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 4,
+  "position": 5,
+  "outcome": "not good",
+  "height_mm": 5.3,
+  "ball_centre_px": [
+   640.5,
+   99.6
+  ],
+  "ball_radius_px": 37.9,
+  "ball_half_height_px": 38.4,
+  "cue_line_px": [
+   [
+    428.6,
+    99.3
+   ],
+   [
+    602.6,
+    106.7
+   ]
+  ],
+  "mm_per_px": 0.7544,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s05.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 5,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 6.8,
+  "ball_centre_px": [
+   639.8,
+   100.5
+  ],
+  "ball_radius_px": 38.0,
+  "ball_half_height_px": 38.5,
+  "cue_line_px": [
+   [
+    427.8,
+    99.1
+   ],
+   [
+    601.8,
+    109.7
+   ]
+  ],
+  "mm_per_px": 0.7517,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s06.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 6,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 4.7,
+  "ball_centre_px": [
+   639.9,
+   100.0
+  ],
+  "ball_radius_px": 38.4,
+  "ball_half_height_px": 38.0,
+  "cue_line_px": [
+   [
+    427.5,
+    98.9
+   ],
+   [
+    601.5,
+    106.4
+   ]
+  ],
+  "mm_per_px": 0.744,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s07.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 7,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 6.6,
+  "ball_centre_px": [
+   640.2,
+   99.5
+  ],
+  "ball_radius_px": 40.5,
+  "ball_half_height_px": 40.5,
+  "cue_line_px": [
+   [
+    425.7,
+    95.8
+   ],
+   [
+    599.7,
+    108.8
+   ]
+  ],
+  "mm_per_px": 0.7057,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s08.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 8,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 5.5,
+  "ball_centre_px": [
+   640.2,
+   100.1
+  ],
+  "ball_radius_px": 44.2,
+  "ball_half_height_px": 43.9,
+  "cue_line_px": [
+   [
+    422.0,
+    99.2
+   ],
+   [
+    596.0,
+    108.5
+   ]
+  ],
+  "mm_per_px": 0.646,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s09.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 9,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 9.0,
+  "ball_centre_px": [
+   639.5,
+   99.9
+  ],
+  "ball_radius_px": 42.1,
+  "ball_half_height_px": 44.1,
+  "cue_line_px": [
+   [
+    423.4,
+    102.6
+   ],
+   [
+    597.4,
+    113.9
+   ]
+  ],
+  "mm_per_px": 0.6781,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F2_r7_s10.jpg",
+  "drill": "F2",
+  "run": 7,
+  "n": 10,
+  "position": 3,
+  "outcome": "good",
+  "height_mm": 5.7,
+  "ball_centre_px": [
+   640.5,
+   100.2
+  ],
+  "ball_radius_px": 44.6,
+  "ball_half_height_px": 43.8,
+  "cue_line_px": [
+   [
+    421.8,
+    101.0
+   ],
+   [
+    595.8,
+    109.0
+   ]
+  ],
+  "mm_per_px": 0.6402,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F4_r1_s01.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 1,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 12.4,
+  "ball_centre_px": [
+   640.2,
+   100.4
+  ],
+  "ball_radius_px": 28.4,
+  "ball_half_height_px": 29.6,
+  "cue_line_px": [
+   [
+    437.8,
+    102.8
+   ],
+   [
+    611.8,
+    113.2
+   ]
+  ],
+  "mm_per_px": 1.0079,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r1_s02.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 2,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 10.3,
+  "ball_centre_px": [
+   639.9,
+   99.7
+  ],
+  "ball_radius_px": 29.7,
+  "ball_half_height_px": 29.3,
+  "cue_line_px": [
+   [
+    436.2,
+    102.5
+   ],
+   [
+    610.2,
+    110.2
+   ]
+  ],
+  "mm_per_px": 0.9635,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r1_s03.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 3,
+  "position": 2,
+  "outcome": "not good",
+  "height_mm": 8.6,
+  "ball_centre_px": [
+   639.8,
+   99.8
+  ],
+  "ball_radius_px": 30.3,
+  "ball_half_height_px": 29.2,
+  "cue_line_px": [
+   [
+    435.5,
+    101.2
+   ],
+   [
+    609.5,
+    108.6
+   ]
+  ],
+  "mm_per_px": 0.9445,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r1_s04.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 4,
+  "position": 1,
+  "outcome": "good",
+  "height_mm": 13.0,
+  "ball_centre_px": [
+   640.0,
+   100.0
+  ],
+  "ball_radius_px": 34.0,
+  "ball_half_height_px": 31.0,
+  "cue_line_px": [
+   [
+    432.0,
+    103.8
+   ],
+   [
+    606.0,
+    113.4
+   ]
+  ],
+  "mm_per_px": 0.8404,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r1_s05.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 5,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 10.2,
+  "ball_centre_px": [
+   640.1,
+   100.4
+  ],
+  "ball_radius_px": 36.6,
+  "ball_half_height_px": 34.6,
+  "cue_line_px": [
+   [
+    429.5,
+    104.7
+   ],
+   [
+    603.5,
+    112.6
+   ]
+  ],
+  "mm_per_px": 0.7797,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r1_s06.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 6,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 9.5,
+  "ball_centre_px": [
+   639.5,
+   100.0
+  ],
+  "ball_radius_px": 35.6,
+  "ball_half_height_px": 35.0,
+  "cue_line_px": [
+   [
+    429.9,
+    105.2
+   ],
+   [
+    603.9,
+    111.6
+   ]
+  ],
+  "mm_per_px": 0.8018,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r1_s07.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 7,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 14.0,
+  "ball_centre_px": [
+   639.9,
+   100.3
+  ],
+  "ball_radius_px": 37.1,
+  "ball_half_height_px": 34.7,
+  "cue_line_px": [
+   [
+    428.7,
+    107.7
+   ],
+   [
+    602.7,
+    117.8
+   ]
+  ],
+  "mm_per_px": 0.7697,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F4_r1_s08.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 8,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 10.6,
+  "ball_centre_px": [
+   640.2,
+   99.5
+  ],
+  "ball_radius_px": 33.2,
+  "ball_half_height_px": 32.5,
+  "cue_line_px": [
+   [
+    433.0,
+    104.3
+   ],
+   [
+    607.0,
+    111.5
+   ]
+  ],
+  "mm_per_px": 0.8618,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r1_s09.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 9,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 11.5,
+  "ball_centre_px": [
+   640.2,
+   100.1
+  ],
+  "ball_radius_px": 34.0,
+  "ball_half_height_px": 31.9,
+  "cue_line_px": [
+   [
+    432.3,
+    104.0
+   ],
+   [
+    606.3,
+    112.9
+   ]
+  ],
+  "mm_per_px": 0.841,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F4_r1_s10.jpg",
+  "drill": "F4",
+  "run": 1,
+  "n": 10,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 14.2,
+  "ball_centre_px": [
+   640.5,
+   99.9
+  ],
+  "ball_radius_px": 32.6,
+  "ball_half_height_px": 32.1,
+  "cue_line_px": [
+   [
+    433.9,
+    105.5
+   ],
+   [
+    607.9,
+    115.7
+   ]
+  ],
+  "mm_per_px": 0.8761,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F4_r2_s01.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 1,
+  "position": 4,
+  "outcome": "not good",
+  "height_mm": 16.0,
+  "ball_centre_px": [
+   639.6,
+   100.1
+  ],
+  "ball_radius_px": 29.4,
+  "ball_half_height_px": 29.9,
+  "cue_line_px": [
+   [
+    436.2,
+    104.6
+   ],
+   [
+    610.2,
+    116.6
+   ]
+  ],
+  "mm_per_px": 0.9726,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r2_s02.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 2,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 7.0,
+  "ball_centre_px": [
+   640.0,
+   100.0
+  ],
+  "ball_radius_px": 29.8,
+  "ball_half_height_px": 29.0,
+  "cue_line_px": [
+   [
+    436.1,
+    99.3
+   ],
+   [
+    610.1,
+    107.0
+   ]
+  ],
+  "mm_per_px": 0.9576,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r2_s03.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 3,
+  "position": 2,
+  "outcome": "not good",
+  "height_mm": 8.7,
+  "ball_centre_px": [
+   640.1,
+   100.2
+  ],
+  "ball_radius_px": 30.3,
+  "ball_half_height_px": 28.8,
+  "cue_line_px": [
+   [
+    435.8,
+    101.4
+   ],
+   [
+    609.8,
+    108.9
+   ]
+  ],
+  "mm_per_px": 0.9433,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r2_s04.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 4,
+  "position": 1,
+  "outcome": "good",
+  "height_mm": 12.0,
+  "ball_centre_px": [
+   640.1,
+   100.2
+  ],
+  "ball_radius_px": 31.0,
+  "ball_half_height_px": 28.8,
+  "cue_line_px": [
+   [
+    435.1,
+    104.6
+   ],
+   [
+    609.1,
+    112.8
+   ]
+  ],
+  "mm_per_px": 0.921,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r2_s05.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 5,
+  "position": 2,
+  "outcome": "not good",
+  "height_mm": 15.8,
+  "ball_centre_px": [
+   640.5,
+   100.5
+  ],
+  "ball_radius_px": 30.8,
+  "ball_half_height_px": 29.5,
+  "cue_line_px": [
+   [
+    435.6,
+    107.3
+   ],
+   [
+    609.6,
+    116.8
+   ]
+  ],
+  "mm_per_px": 0.9267,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r2_s06.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 6,
+  "position": 1,
+  "outcome": "good",
+  "height_mm": 14.0,
+  "ball_centre_px": [
+   640.1,
+   100.0
+  ],
+  "ball_radius_px": 31.3,
+  "ball_half_height_px": 29.0,
+  "cue_line_px": [
+   [
+    434.7,
+    103.9
+   ],
+   [
+    608.7,
+    113.7
+   ]
+  ],
+  "mm_per_px": 0.912,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r2_s07.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 7,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 10.3,
+  "ball_centre_px": [
+   639.8,
+   99.5
+  ],
+  "ball_radius_px": 30.7,
+  "ball_half_height_px": 29.5,
+  "cue_line_px": [
+   [
+    435.1,
+    101.8
+   ],
+   [
+    609.1,
+    110.2
+   ]
+  ],
+  "mm_per_px": 0.9317,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r2_s08.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 8,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 9.6,
+  "ball_centre_px": [
+   640.2,
+   99.8
+  ],
+  "ball_radius_px": 29.5,
+  "ball_half_height_px": 29.2,
+  "cue_line_px": [
+   [
+    436.8,
+    101.8
+   ],
+   [
+    610.8,
+    109.7
+   ]
+  ],
+  "mm_per_px": 0.9702,
+  "person_in_crop": false
+ },
+ {
+  "file": "frames/F4_r2_s09.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 9,
+  "position": 2,
+  "outcome": "good",
+  "height_mm": 13.0,
+  "ball_centre_px": [
+   640.0,
+   100.0
+  ],
+  "ball_radius_px": 34.0,
+  "ball_half_height_px": 32.5,
+  "cue_line_px": [
+   [
+    432.0,
+    104.8
+   ],
+   [
+    606.0,
+    114.3
+   ]
+  ],
+  "mm_per_px": 0.8404,
+  "person_in_crop": true
+ },
+ {
+  "file": "frames/F4_r2_s10.jpg",
+  "drill": "F4",
+  "run": 2,
+  "n": 10,
+  "position": 3,
+  "outcome": "not good",
+  "height_mm": 9.7,
+  "ball_centre_px": [
+   640.0,
+   100.3
+  ],
+  "ball_radius_px": 32.9,
+  "ball_half_height_px": 32.7,
+  "cue_line_px": [
+   [
+    433.1,
+    104.7
+   ],
+   [
+    607.1,
+    111.3
+   ]
+  ],
+  "mm_per_px": 0.8684,
+  "person_in_crop": true
+ }
+]

@@ -1,0 +1,51 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S018,2026-11-11,I,,F6,1,1,1,miss_pot,,,blocked
+S018,2026-11-11,I,,F6,2,2,1,miss_pot,,,blocked
+S018,2026-11-11,I,,F6,3,3,1,miss_pot,,,blocked
+S018,2026-11-11,I,,F6,4,4,1,miss_pot,,,blocked
+S018,2026-11-11,I,,F6,5,5,1,success,,,blocked
+S018,2026-11-11,I,,F6,6,6,1,success,,,blocked
+S018,2026-11-11,I,,F6,7,7,1,success,,,blocked
+S018,2026-11-11,I,,F6,8,8,1,success,,,blocked
+S018,2026-11-11,I,,F6,9,9,1,success,,,blocked
+S018,2026-11-11,I,,F6,10,10,1,success,,,blocked
+S018,2026-11-11,I,,F6,1,1,1,success,,,blocked; run=2
+S018,2026-11-11,I,,F6,2,2,1,success,,,blocked; run=2
+S018,2026-11-11,I,,F6,3,3,1,miss_pot,,,blocked; run=2
+S018,2026-11-11,I,,F6,4,4,1,success,,,blocked; run=2
+S018,2026-11-11,I,,F6,5,5,1,miss_pot,,,blocked; run=2
+S018,2026-11-11,I,,F6,6,6,1,miss_pot,,,blocked; run=2
+S018,2026-11-11,I,,F6,7,7,1,success,,,blocked; run=2
+S018,2026-11-11,I,,F6,8,8,1,miss_pot,,,blocked; run=2
+S018,2026-11-11,I,,F6,9,9,1,foul,,scratch,blocked; run=2
+S018,2026-11-11,I,,F6,10,10,1,success,,,blocked; run=2
+S018,2026-11-11,I,,F6,1,1,1,success,,,blocked; run=3
+S018,2026-11-11,I,,F6,2,2,1,miss_pot,,,blocked; run=3
+S018,2026-11-11,I,,F6,3,3,1,miss_pot,,,blocked; run=3
+S018,2026-11-11,I,,F6,4,4,1,miss_pot,,,blocked; run=3
+S018,2026-11-11,I,,F6,5,5,1,miss_pot,,,blocked; run=3
+S018,2026-11-11,I,,F6,6,6,1,success,,,blocked; run=3
+S018,2026-11-11,I,,F6,7,7,1,miss_pot,,,blocked; run=3
+S018,2026-11-11,I,,F6,8,8,1,miss_pot,,,blocked; run=3
+S018,2026-11-11,I,,F6,9,9,1,miss_pot,,,blocked; run=3
+S018,2026-11-11,I,,F6,10,10,1,success,,,blocked; run=3
+S018,2026-11-11,I,,F6,1,1,1,success,,,blocked; run=4
+S018,2026-11-11,I,,F6,2,2,1,success,,,blocked; run=4
+S018,2026-11-11,I,,F6,3,3,1,miss_pot,,,blocked; run=4
+S018,2026-11-11,I,,F6,4,4,1,miss_pot,,,blocked; run=4
+S018,2026-11-11,I,,F6,5,5,1,miss_pot,,,blocked; run=4
+S018,2026-11-11,I,,F6,6,6,1,miss_pot,,,blocked; run=4
+S018,2026-11-11,I,,F6,7,7,1,miss_pot,,,blocked; run=4
+S018,2026-11-11,I,,F6,8,8,1,miss_pot,,,blocked; run=4
+S018,2026-11-11,I,,F6,9,9,1,miss_pot,,,blocked; run=4
+S018,2026-11-11,I,,F6,10,10,1,miss_pot,,slop,blocked; run=4
+S018,2026-11-11,I,,F6,1,1,1,miss_pot,,,blocked; run=5
+S018,2026-11-11,I,,F6,2,2,1,success,,,blocked; run=5
+S018,2026-11-11,I,,F6,3,3,1,miss_pot,,,blocked; run=5
+S018,2026-11-11,I,,F6,4,4,1,miss_pot,,,blocked; run=5
+S018,2026-11-11,I,,F6,5,5,1,success,,,blocked; run=5
+S018,2026-11-11,I,,F6,6,6,1,miss_pot,,,blocked; run=5
+S018,2026-11-11,I,,F6,7,7,1,miss_pot,,,blocked; run=5
+S018,2026-11-11,I,,F6,8,8,1,miss_pot,,,blocked; run=5
+S018,2026-11-11,I,,F6,9,9,1,miss_pot,,,blocked; run=5
+S018,2026-11-11,I,,F6,10,10,1,miss_pot,,,blocked; run=5

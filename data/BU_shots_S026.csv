@@ -1,0 +1,11 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S026,2026-11-27,I,,F1,1,4,1,success,,,
+S026,2026-11-27,I,,F1,2,5,1,success,,,
+S026,2026-11-27,I,,F1,3,6,1,success,,,
+S026,2026-11-27,I,,F1,4,7,1,miss_pot,,,
+S026,2026-11-27,I,,F1,5,6,1,success,,,
+S026,2026-11-27,I,,F1,6,7,1,success,,,
+S026,2026-11-27,I,,F1,7,7,1,miss_pot,,,
+S026,2026-11-27,I,,F1,8,6,1,miss_pot,,,
+S026,2026-11-27,I,,F1,9,5,1,success,,,
+S026,2026-11-27,I,,F1,10,6,1,success,,,scratch (F1 allows; ball potted)

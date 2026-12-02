@@ -1,0 +1,91 @@
+drill,run,n,hit_frame,position,height_mm,speed_m_s,outcome,outcome_source,direction,bridge_mm,set_height_mm,stop_from_contact_mm,flags
+F2,1,1,1134,4,9.1,3.9,not good,call,wide,365,10.2,44,
+F2,1,2,743,3,4.3,4.33,not good,call,wide,365,9.4,164,
+F2,1,3,1041,2,3.4,2.88,good,call,,315,9.6,35,
+F2,1,4,1373,3,3.9,4.26,not good,call,wide,375,8.1,63,
+F2,1,5,999,2,5.4,3.16,good,call,,330,8.4,,
+F2,1,6,1161,3,7.8,3.4,not good,call,forward; wide,350,8.6,,
+F2,1,7,997,2,5.4,3.01,not good,call,wide,345,9.6,,
+F2,1,8,593,1,6.2,1.47,good,call,,250,8.0,-1,u
+F2,1,9,1357,2,7.9,2.74,not good,call,back,320,8.3,-99,
+F2,1,10,625,1,5.0,1.66,good,call,,295,7.8,-18,u
+F2,2,1,969,4,9.7,3.7,good,call,,375,8.3,63,
+F2,2,2,1436,5,12.2,3.76,good,call,,390,10.5,52,
+F2,2,3,1530,6,11.1,4.48,not good,call,forward,415,12.0,,
+F2,2,4,1331,5,5.6,4.56,not good,call,forward,435,11.2,,
+F2,2,5,1389,4,6.4,4.4,not good,call,wide,410,7.5,,
+F2,2,6,1289,3,4.0,3.54,not good,call,forward,305,6.2,,
+F2,2,7,782,2,3.9,2.9,good,call,,280,8.3,18,u
+F2,2,8,979,3,7.0,4.03,not good,call,back,330,8.5,0,
+F2,2,9,545,2,5.5,2.36,good,call,,330,4.8,42,u
+F2,2,10,733,3,6.4,3.53,good,call,,310,9.4,18,
+F2,3,1,868,4,9.7,3.73,good,next set-up,,345,9.2,13,
+F2,3,2,3723,5,8.4,3.96,not good,next set-up,,365,8.8,,
+F2,3,3,7165,4,7.7,4.36,good,next set-up,,445,9.4,54,
+F2,3,4,10121,5,11.0,4.18,good,next set-up,,405,11.0,0,
+F2,3,5,13383,6,12.0,4.74,not good,next set-up,,435,12.4,54,
+F2,3,6,16275,5,9.9,4.34,not good,next set-up,,405,10.5,-49,
+F2,3,7,19305,4,14.4,3.3,not good,next set-up,forward,415,12.7,245,
+F2,3,8,21710,3,6.7,4.05,good,next set-up,,360,10.7,5,
+F2,3,9,23927,4,10.0,4.18,not good,next set-up,back,385,10.0,-345,
+F2,3,10,26539,3,6.7,3.91,good,seen in video,,360,10.1,-18,
+F2,4,1,1227,4,11.6,4.46,not good,next set-up,,415,10.5,-17,
+F2,4,2,3014,3,8.2,3.54,good,next set-up,,330,10.2,8,
+F2,4,3,5342,4,13.4,3.62,not good,next set-up,back,420,10.6,-179,
+F2,4,4,7406,3,4.1,3.92,good,next set-up,,390,7.9,13,
+F2,4,5,9399,4,8.7,4.05,good,next set-up,,405,8.3,7,
+F2,4,6,12150,5,6.0,4.3,not good,next set-up,forward,430,,115,e
+F2,4,7,15083,4,2.6,4.01,not good,next set-up,,395,4.4,,
+F2,4,8,17366,3,2.6,3.81,not good,next set-up,forward,340,7.8,60,
+F2,4,9,19349,2,1.8,2.77,not good,next set-up,forward,275,3.9,116,
+F2,4,10,21253,1,6.3,1.5,good,seen in video,,265,6.6,1,u
+F2,5,1,1166,4,4.3,4.05,not good,next set-up,forward,315,4.5,172,
+F2,5,2,3097,3,7.0,3.4,good,next set-up,,300,7.9,28,
+F2,5,3,4949,4,9.1,4.11,good,next set-up,,325,8.4,8,
+F2,5,4,7431,5,10.9,4.76,good,next set-up,,375,10.0,-19,
+F2,5,5,11160,6,7.8,5.05,not good,next set-up,,350,9.8,,
+F2,5,6,13518,5,3.0,5.54,not good,next set-up,forward,315,7.7,96,
+F2,5,7,15538,4,4.5,4.48,not good,next set-up,forward,300,6.0,103,
+F2,5,8,17699,3,4.8,4.21,not good,next set-up,,265,6.3,39,
+F2,5,9,19753,2,3.9,3.0,good,next set-up,,255,5.1,-17,c
+F2,5,10,21245,3,3.8,4.38,good,thumb,,275,6.0,28,
+F2,6,1,1823,4,8.8,4.1,not good,next set-up,back,325,8.9,-112,
+F2,6,2,3644,3,1.6,3.95,not good,next set-up,forward,310,6.2,85,
+F2,6,3,5326,2,5.5,2.8,good,next set-up,,220,8.0,0,
+F2,6,4,7024,3,2.1,4.4,not good,next set-up,forward,250,5.8,91,
+F2,6,5,8778,2,3.6,2.86,good,next set-up,,255,6.4,13,u
+F2,6,6,10545,3,5.2,4.18,good,next set-up,,305,9.2,15,u
+F2,6,7,12780,4,8.5,4.78,not good,next set-up,back,320,8.2,-75,
+F2,6,8,14542,3,5.2,4.08,good,next set-up,,285,7.0,4,
+F2,6,9,16206,4,9.9,4.37,not good,next set-up,back,335,8.8,-209,
+F2,6,10,17901,3,5.3,4.25,not good,thumb,,295,6.8,-46,u
+F2,7,1,1400,4,3.0,4.63,not good,next set-up,,335,7.1,,
+F2,7,2,3862,3,2.4,4.26,good,next set-up,,300,4.8,13,
+F2,7,3,6175,4,5.5,4.46,good,next set-up,,355,7.2,-16,
+F2,7,4,9349,5,5.3,5.1,not good,next set-up,,380,,,
+F2,7,5,11663,4,6.8,4.44,not good,next set-up,back,345,6.7,-116,
+F2,7,6,14687,3,4.7,4.14,good,next set-up,,315,4.3,-31,
+F2,7,7,16844,4,6.6,4.89,not good,next set-up,,330,5.6,,
+F2,7,8,18966,3,5.5,3.47,good,next set-up,,305,5.7,,
+F2,7,9,21251,4,9.0,4.76,not good,next set-up,back,325,8.7,-73,
+F2,7,10,22919,3,5.7,4.01,good,thumb,,305,7.5,,u
+F4,1,1,1004,4,12.4,3.91,not good,next set-up,,365,12.3,-33,
+F4,1,2,3055,3,10.3,3.79,not good,next set-up,,330,10.8,-211,c
+F4,1,3,4909,2,8.6,3.5,not good,next set-up,,325,11.2,-184,c
+F4,1,4,7040,1,13.0,2.2,good,next set-up,,330,,-885,ue
+F4,1,5,9311,2,10.2,3.23,good,next set-up,,280,11.7,-408,c
+F4,1,6,11853,3,9.5,4.34,not good,next set-up,,325,11.1,-240,c
+F4,1,7,14043,2,14.0,2.91,good,next set-up,,280,12.5,-645,c
+F4,1,8,16386,3,10.6,4.11,not good,next set-up,,295,11.2,-79,c
+F4,1,9,19146,2,11.5,3.05,good,next set-up,,315,12.0,-568,c
+F4,1,10,23477,3,14.2,3.53,not good,thumb,,345,13.0,-499,
+F4,2,1,1269,4,16.0,3.17,not good,next set-up,,375,13.9,-3,
+F4,2,2,3801,3,7.0,4.34,not good,next set-up,,315,12.5,-83,
+F4,2,3,5778,2,8.7,3.7,not good,next set-up,,295,9.8,-229,c
+F4,2,4,7446,1,12.0,2.4,good,next set-up,,255,,-905,ce
+F4,2,5,9729,2,15.8,2.67,not good,next set-up,,330,11.9,-1056,c
+F4,2,6,12116,1,14.0,2.2,good,next set-up,,250,,-960,ce
+F4,2,7,14133,2,10.3,3.13,good,next set-up,,275,11.8,-403,c
+F4,2,8,18078,3,9.6,3.47,not good,next set-up,,350,11.3,,u
+F4,2,9,19841,2,13.0,3.0,good,next set-up,,315,,-890,ce
+F4,2,10,21788,3,9.7,4.18,not good,thumb,,280,11.6,-377,c

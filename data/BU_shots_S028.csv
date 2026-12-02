@@ -1,0 +1,16 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S028,2026-11-29,X,,101A,1,1,1,success,5,,
+S028,2026-11-29,X,,101A,2,2,1,success,5,,
+S028,2026-11-29,X,,101A,3,3,1,miss_pot,4,ended on the 9,
+S028,2026-11-29,X,,101A,4,4,1,miss_pot,4,ended on the 9,
+S028,2026-11-29,X,,101A,5,5,1,success,5,,
+S028,2026-11-29,X,,101A,1,1,1,success,5,,run=2
+S028,2026-11-29,X,,101A,2,2,1,foul,1,scratch on the 6 with the 6 pocketed; rushed the 5 and CB on rail,run=2
+S028,2026-11-29,X,,101A,3,3,1,success,5,,run=2
+S028,2026-11-29,X,,101A,4,4,1,success,5,,run=2
+S028,2026-11-29,X,,101A,5,5,1,success,5,,run=2
+S028,2026-11-29,X,,101A,1,1,1,success,5,,run=3
+S028,2026-11-29,X,,101A,2,2,1,success,5,,run=3
+S028,2026-11-29,X,,101A,3,3,1,success,5,,run=3
+S028,2026-11-29,X,,101A,4,4,1,success,5,,run=3
+S028,2026-11-29,X,,101A,5,5,1,success,5,,run=3

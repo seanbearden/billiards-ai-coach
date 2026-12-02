@@ -1,0 +1,33 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S004,2026-08-29,II,B,S6,1,1,1,success,,,pocket=head-right; cb=toward-head
+S004,2026-08-29,II,B,S6,2,2,1,foul,,,pocket=head-right; cb=toward-head
+S004,2026-08-29,II,B,S6,3,3,1,success,,,pocket=head-right; cb=toward-head
+S004,2026-08-29,II,B,S6,1,1,1,success,,,pocket=head-right; cb=toward-head; run=2
+S004,2026-08-29,II,B,S6,2,2,1,success,,,pocket=head-right; cb=toward-head; run=2
+S004,2026-08-29,II,B,S6,3,3,1,success,,,pocket=head-right; cb=toward-head; run=2
+S004,2026-08-29,II,B,S6,1,1,1,success,,,pocket=head-left; cb=toward-head; run=3
+S004,2026-08-29,II,B,S6,2,2,1,success,,,pocket=head-left; cb=toward-head; run=3
+S004,2026-08-29,II,B,S6,3,3,1,miss_pot,,,pocket=head-left; cb=toward-head; run=3
+S004,2026-08-29,II,B,S6,1,1,1,success,,,pocket=head-left; cb=toward-head; run=4
+S004,2026-08-29,II,B,S6,2,2,1,success,,,pocket=head-left; cb=toward-head; run=4
+S004,2026-08-29,II,B,S6,3,3,1,success,,,pocket=head-left; cb=toward-head; run=4
+S004,2026-08-29,X,,101A,1,1,1,miss_pot,4,9,cb=toward-foot
+S004,2026-08-29,X,,101A,2,2,1,success,5,,cb=toward-foot
+S004,2026-08-29,X,,101A,3,3,1,miss_pot,3,4,cb=toward-foot
+S004,2026-08-29,X,,101A,4,4,1,miss_pot,3,4,cb=toward-foot
+S004,2026-08-29,X,,101A,5,5,1,miss_pot,3,4,cb=toward-foot
+S004,2026-08-29,X,,101B,1,1,1,success,5,"bank on 8, intentional",cb=toward-foot
+S004,2026-08-29,X,,101B,2,2,1,miss_pot,4,9 rattled in jaws,cb=toward-foot
+S004,2026-08-29,X,,101B,3,3,1,miss_pot,3,4 bridge shot,cb=toward-foot
+S004,2026-08-29,X,,101B,4,4,1,miss_pot,3,4 bridge shot,cb=toward-foot
+S004,2026-08-29,X,,101B,5,5,1,miss_pot,1,6,cb=toward-foot
+S004,2026-08-29,X,,101C,1,1,1,foul,2,scratch on 7,cb=toward-foot
+S004,2026-08-29,X,,101C,2,2,1,miss_pot,1,6,cb=toward-foot
+S004,2026-08-29,X,,101C,3,3,1,miss_pot,1,6,cb=toward-foot
+S004,2026-08-29,X,,101C,4,4,1,miss_pot,2,7,cb=toward-foot
+S004,2026-08-29,X,,101C,5,5,1,miss_pot,3,8,cb=toward-foot
+S004,2026-08-29,X,,101D,1,1,1,miss_pot,1,6,cb=toward-foot
+S004,2026-08-29,X,,101D,2,2,1,miss_pot,4,9,cb=toward-foot
+S004,2026-08-29,X,,101D,3,3,1,miss_pot,4,9,cb=toward-foot
+S004,2026-08-29,X,,101D,4,4,1,miss_pot,3,8,cb=toward-foot
+S004,2026-08-29,X,,101D,5,5,1,miss_pot,1,6,cb=toward-foot

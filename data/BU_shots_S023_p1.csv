@@ -1,0 +1,128 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S023,2026-11-22,I,,F1,1,4,1,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F1,2,3,1,success,,,pocket=head-right
+S023,2026-11-22,I,,F1,3,4,1,success,,,pocket=head-right
+S023,2026-11-22,I,,F1,4,5,1,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F1,5,4,1,success,,,pocket=head-right
+S023,2026-11-22,I,,F1,6,5,1,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F1,7,4,1,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F1,8,3,1,success,,,pocket=head-right
+S023,2026-11-22,I,,F1,9,4,1,success,,,pocket=head-right
+S023,2026-11-22,I,,F1,10,5,1,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F2,1,4,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F2,2,3,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F2,3,2,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F2,4,3,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F2,5,2,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F2,6,3,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F2,7,4,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F2,8,3,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F2,9,2,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F2,10,3,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F3,1,4,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F3,2,5,1,foul,,scratch,pocket=head-left
+S023,2026-11-22,I,,F3,3,4,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F3,4,5,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F3,5,6,1,foul,,scratch,pocket=head-left
+S023,2026-11-22,I,,F3,6,5,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F3,7,6,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F3,8,5,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F3,9,6,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F3,10,5,1,miss_pot,,,pocket=head-left
+S023,2026-11-22,I,,F4,1,4,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F4,2,3,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F4,3,2,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F4,4,1,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F4,5,1,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F4,6,2,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F4,7,1,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F4,8,2,1,miss_position,,,pocket=head-left
+S023,2026-11-22,I,,F4,9,1,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F4,10,2,1,success,,,pocket=head-left
+S023,2026-11-22,I,,F5,1,4,1,miss_position,,,pocket=side-right
+S023,2026-11-22,I,,F5,2,3,1,miss_position,,,pocket=side-right
+S023,2026-11-22,I,,F5,3,2,1,miss_position,,,pocket=side-right
+S023,2026-11-22,I,,F5,4,1,1,miss_position,,,pocket=side-right
+S023,2026-11-22,I,,F5,5,1,1,success,,,pocket=side-right
+S023,2026-11-22,I,,F5,6,2,1,miss_position,,,pocket=side-right
+S023,2026-11-22,I,,F5,7,1,1,success,,,pocket=side-right
+S023,2026-11-22,I,,F5,8,2,1,success,,,pocket=side-right
+S023,2026-11-22,I,,F5,9,3,1,miss_position,,,pocket=side-right
+S023,2026-11-22,I,,F5,10,2,1,miss_position,,,pocket=side-right
+S023,2026-11-22,I,,F6,1,1,1,success,,,
+S023,2026-11-22,I,,F6,2,2,1,miss_pot,,,
+S023,2026-11-22,I,,F6,3,3,1,miss_pot,,,
+S023,2026-11-22,I,,F6,4,4,1,miss_pot,,,
+S023,2026-11-22,I,,F6,5,5,1,success,,,
+S023,2026-11-22,I,,F6,6,6,1,success,,,
+S023,2026-11-22,I,,F6,7,7,1,miss_pot,,,
+S023,2026-11-22,I,,F6,8,8,1,miss_pot,,,
+S023,2026-11-22,I,,F6,9,9,1,miss_pot,,,
+S023,2026-11-22,I,,F6,10,10,1,miss_pot,,,
+S023,2026-11-22,I,,F7,1,1,1,miss_position,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,2,1,2,miss_position,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,3,2,1,miss_position,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,4,2,2,success,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,5,3,1,success,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,6,3,2,success,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,7,4,1,success,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,8,4,2,success,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,9,5,1,miss_position,,,pocket=side-right; unscored; object ball in wrong spot; restarted
+S023,2026-11-22,I,,F7,1,1,1,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,2,1,2,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,3,2,1,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,4,2,2,success,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,5,3,1,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,6,3,2,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,7,4,1,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,8,4,2,success,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,9,5,1,success,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,10,5,2,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,11,6,1,success,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,12,6,2,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,13,7,1,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,14,7,2,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,15,8,1,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,16,8,2,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,17,9,1,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,18,9,2,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,19,10,1,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F7,20,10,2,miss_position,,,pocket=side-right; run=2
+S023,2026-11-22,I,,F8,1,1,1,success,,,pocket=head-right
+S023,2026-11-22,I,,F8,2,1,2,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,3,1,3,success,,,pocket=head-right
+S023,2026-11-22,I,,F8,4,1,4,success,,,pocket=head-right
+S023,2026-11-22,I,,F8,5,2,1,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F8,6,2,2,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,7,2,3,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,8,2,4,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,9,3,1,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,10,3,2,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,11,3,3,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F8,12,3,4,success,,,pocket=head-right
+S023,2026-11-22,I,,F8,13,4,1,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F8,14,4,2,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F8,15,4,3,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,16,4,4,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,17,5,1,miss_pot,,,pocket=head-right
+S023,2026-11-22,I,,F8,18,5,2,miss_position,,,pocket=head-right
+S023,2026-11-22,I,,F8,19,5,3,success,,,pocket=head-right
+S023,2026-11-22,I,,F8,20,5,4,miss_pot,,,pocket=head-right
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,1,,practice
+S023,2026-11-22,II,B,S1,2,2,1,miss_pot,1,,practice
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,1,,practice; run=2
+S023,2026-11-22,II,B,S1,2,2,1,miss_pot,1,,practice; run=2
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,2,,practice; run=3
+S023,2026-11-22,II,B,S1,2,2,1,success,4,,practice; run=3
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,2,,practice; run=4
+S023,2026-11-22,II,B,S1,2,2,1,miss_pot,1,,practice; run=4
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,2,,practice; run=5
+S023,2026-11-22,II,B,S1,2,2,1,miss_pot,1,,practice; run=5
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,2,,practice; run=6
+S023,2026-11-22,II,B,S1,2,2,1,miss_pot,1,,practice; run=6
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,2,,practice; run=7
+S023,2026-11-22,II,B,S1,2,2,1,miss_pot,1,,practice; run=7
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,2,,practice; run=8
+S023,2026-11-22,II,B,S1,2,2,1,miss_pot,2,missed 3,practice; run=8
+S023,2026-11-22,II,B,S1,1,1,1,miss_pot,1,missed 2,practice; run=9
+S023,2026-11-22,II,B,S1,2,2,1,miss_pot,1,missed 2,practice; run=9

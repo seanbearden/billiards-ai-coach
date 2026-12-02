@@ -1,0 +1,34 @@
+[project]
+name = "billiards-ai-coach"
+version = "0.1.0"
+description = "Stroke analysis for pool from high-speed phone video, linked to Billiard University drill data through a tested scoring engine and skill-frontier models."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Sean Bearden" }]
+dependencies = []  # the scoring engine and skill model are stdlib-only
+
+[project.optional-dependencies]
+analysis = ["numpy", "pandas", "matplotlib", "scipy"]
+video = ["numpy", "scipy", "opencv-contrib-python", "mediapipe", "pillow", "matplotlib"]
+dev = ["pytest", "ruff"]
+
+[project.urls]
+Homepage = "https://seanbearden.com"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "stroke_video"]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B905"]  # zip() calls predate strict=; lengths are checked where it matters
+
+[tool.ruff.lint.per-file-ignores]
+"src/bu_weekly_digest.py" = ["E501"]  # embedded HTML/CSS
+# Research scripts from the video pipeline: correctness rules only, style left as written.
+"stroke_video/**" = ["E501", "E701", "E702", "E703", "E731", "E741", "E401", "E402", "F403", "F405", "I001", "B007", "B023", "B905", "UP031", "UP034", "W291", "F841"]

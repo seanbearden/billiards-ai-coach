@@ -1,0 +1,11 @@
+n,call_verbatim,ladder_position,result_by_session_thread
+1,g,4,good
+2,g,5,good
+3,forward,6,no shape (forward)
+4,forward,5,no shape (forward)
+5,wide,4,"no shape (wide, side not given)"
+6,forward,3,no shape (forward)
+7,good,2,good
+8,backward,3,no shape (backward)
+9,good,2,good
+10,good,3,good

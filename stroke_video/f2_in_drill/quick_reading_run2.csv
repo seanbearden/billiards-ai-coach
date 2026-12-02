@@ -1,0 +1,11 @@
+n,ladder_position,call_verbatim,cue_line_below_centre_mm
+1,4,g,9.5
+2,5,g,12
+3,6,forward,10.5
+4,5,forward,5.5
+5,4,wide,6.5
+6,3,forward,3
+7,2,good,4
+8,3,backward,7
+9,2,good,5.5
+10,3,good,6.5

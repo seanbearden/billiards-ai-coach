@@ -1,0 +1,61 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S009,2026-09-04,I,,F8,1,1,1,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,2,1,2,success,,,pocket=head-left
+S009,2026-09-04,I,,F8,3,1,3,success,,,pocket=head-left
+S009,2026-09-04,I,,F8,4,1,4,success,,,pocket=head-left
+S009,2026-09-04,I,,F8,5,2,1,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,6,2,2,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,7,2,3,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,8,2,4,miss_pot,,,pocket=head-left
+S009,2026-09-04,I,,F8,9,3,1,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,10,3,2,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,11,3,3,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,12,3,4,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,13,4,1,success,,,pocket=head-left
+S009,2026-09-04,I,,F8,14,4,2,success,,,pocket=head-left
+S009,2026-09-04,I,,F8,15,4,3,miss_position,,,pocket=head-left
+S009,2026-09-04,I,,F8,16,4,4,miss_pot,,,pocket=head-left
+S009,2026-09-04,I,,F8,17,5,1,success,,,pocket=head-left
+S009,2026-09-04,I,,F8,18,5,2,success,,,pocket=head-left
+S009,2026-09-04,I,,F8,19,5,3,miss_pot,,,pocket=head-left
+S009,2026-09-04,I,,F8,20,5,4,success,,,pocket=head-left
+S009,2026-09-04,I,,F8,1,1,1,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,2,1,2,success,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,3,1,3,success,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,4,1,4,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,5,2,1,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,6,2,2,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,7,2,3,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,8,2,4,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,9,3,1,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,10,3,2,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,11,3,3,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,12,3,4,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,13,4,1,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,14,4,2,success,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,15,4,3,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,16,4,4,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,17,5,1,miss_position,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,18,5,2,success,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,19,5,3,success,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,20,5,4,success,,,pocket=head-left; run=2
+S009,2026-09-04,I,,F8,1,1,1,miss_position,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,2,1,2,success,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,3,1,3,success,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,4,1,4,success,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,5,2,1,miss_position,,wide,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,6,2,2,miss_position,,wide,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,7,2,3,miss_position,,wide,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,8,2,4,miss_position,,wide,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,9,3,1,success,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,10,3,2,miss_position,,short,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,11,3,3,miss_position,,short,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,12,3,4,miss_position,,long,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,13,4,1,miss_position,,long,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,14,4,2,miss_position,,wide,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,15,4,3,miss_position,,long,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,16,4,4,miss_pot,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,17,5,1,success,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,18,5,2,success,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,19,5,3,success,,,pocket=head-left; run=3
+S009,2026-09-04,I,,F8,20,5,4,success,,,pocket=head-left; run=3

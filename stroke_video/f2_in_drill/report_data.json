@@ -1,0 +1,883 @@
+{
+ "f2": {
+  "shots": 70,
+  "good": 32,
+  "by_position": [
+   {
+    "position": 1,
+    "good": 3,
+    "shots": 3,
+    "rate": 1.0,
+    "low": 0.5257903671597814,
+    "high": 1.0
+   },
+   {
+    "position": 2,
+    "good": 7,
+    "shots": 10,
+    "rate": 0.7,
+    "low": 0.44169293279832844,
+    "high": 0.8731264991203799
+   },
+   {
+    "position": 3,
+    "good": 13,
+    "shots": 23,
+    "rate": 0.5652173913043478,
+    "low": 0.3973758051249681,
+    "high": 0.7193298463708304
+   },
+   {
+    "position": 4,
+    "good": 6,
+    "shots": 22,
+    "rate": 0.2727272727272727,
+    "low": 0.1481453729232238,
+    "high": 0.4470896693944526
+   },
+   {
+    "position": 5,
+    "good": 3,
+    "shots": 9,
+    "rate": 0.3333333333333333,
+    "low": 0.1419674488736473,
+    "high": 0.601747064348194
+   },
+   {
+    "position": 6,
+    "good": 0,
+    "shots": 3,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.47420963284021855
+   }
+  ],
+  "by_run": [
+   {
+    "run": 1,
+    "good": 4,
+    "shots": 10
+   },
+   {
+    "run": 2,
+    "good": 5,
+    "shots": 10
+   },
+   {
+    "run": 3,
+    "good": 5,
+    "shots": 10
+   },
+   {
+    "run": 4,
+    "good": 4,
+    "shots": 10
+   },
+   {
+    "run": 5,
+    "good": 5,
+    "shots": 10
+   },
+   {
+    "run": 6,
+    "good": 4,
+    "shots": 10
+   },
+   {
+    "run": 7,
+    "good": 5,
+    "shots": 10
+   }
+  ],
+  "line": {
+   "means": {
+    "1": 5.666666666666667,
+    "2": 4.5,
+    "3": 5.423076923076923,
+    "4": 8.25,
+    "5": 11.333333333333334
+   },
+   "counts": {
+    "1": 3,
+    "2": 7,
+    "3": 13,
+    "4": 6,
+    "5": 3
+   },
+   "slope": 2.332692307692308,
+   "intercept": -0.7878205128205095
+  },
+  "scatter": {
+   "mean": -0.7479395604395608,
+   "sd": 2.6106993875605973,
+   "sd_low": 2.2936862433522416,
+   "sd_high": 3.0402625510983112
+  },
+  "predicted_rate": 0.4187472899080941,
+  "goods_leave_one_out_rms": 1.3661250832392897,
+  "window_mm": 1.5,
+  "points": [
+   {
+    "run": 1,
+    "n": 1,
+    "position": 4,
+    "height_mm": 9.0,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 2,
+    "position": 3,
+    "height_mm": 4.0,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 3,
+    "position": 2,
+    "height_mm": 3.5,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 1,
+    "n": 4,
+    "position": 3,
+    "height_mm": 4.0,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 5,
+    "position": 2,
+    "height_mm": 5.5,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 1,
+    "n": 6,
+    "position": 3,
+    "height_mm": 7.5,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 7,
+    "position": 2,
+    "height_mm": 5.5,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 8,
+    "position": 1,
+    "height_mm": 5.5,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 1,
+    "n": 9,
+    "position": 2,
+    "height_mm": 8.0,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 10,
+    "position": 1,
+    "height_mm": 5.0,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 1,
+    "position": 4,
+    "height_mm": 9.5,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 2,
+    "position": 5,
+    "height_mm": 12.0,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 3,
+    "position": 6,
+    "height_mm": 10.5,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 4,
+    "position": 5,
+    "height_mm": 5.5,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 5,
+    "position": 4,
+    "height_mm": 6.5,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 6,
+    "position": 3,
+    "height_mm": 3.0,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 7,
+    "position": 2,
+    "height_mm": 4.0,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 8,
+    "position": 3,
+    "height_mm": 7.0,
+    "speed_m_s": null,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 9,
+    "position": 2,
+    "height_mm": 5.5,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 10,
+    "position": 3,
+    "height_mm": 6.5,
+    "speed_m_s": null,
+    "outcome": "good"
+   },
+   {
+    "run": 3,
+    "n": 1,
+    "position": 4,
+    "height_mm": 9.5,
+    "speed_m_s": 3.7,
+    "outcome": "good"
+   },
+   {
+    "run": 3,
+    "n": 2,
+    "position": 5,
+    "height_mm": 8.5,
+    "speed_m_s": 4.0,
+    "outcome": "not good"
+   },
+   {
+    "run": 3,
+    "n": 3,
+    "position": 4,
+    "height_mm": 7.5,
+    "speed_m_s": 4.4,
+    "outcome": "good"
+   },
+   {
+    "run": 3,
+    "n": 4,
+    "position": 5,
+    "height_mm": 11.0,
+    "speed_m_s": 4.2,
+    "outcome": "good"
+   },
+   {
+    "run": 3,
+    "n": 5,
+    "position": 6,
+    "height_mm": 12.0,
+    "speed_m_s": 4.7,
+    "outcome": "not good"
+   },
+   {
+    "run": 3,
+    "n": 6,
+    "position": 5,
+    "height_mm": 9.5,
+    "speed_m_s": 4.3,
+    "outcome": "not good"
+   },
+   {
+    "run": 3,
+    "n": 7,
+    "position": 4,
+    "height_mm": 14.5,
+    "speed_m_s": 3.3,
+    "outcome": "not good"
+   },
+   {
+    "run": 3,
+    "n": 8,
+    "position": 3,
+    "height_mm": 6.5,
+    "speed_m_s": 4.1,
+    "outcome": "good"
+   },
+   {
+    "run": 3,
+    "n": 9,
+    "position": 4,
+    "height_mm": 10.0,
+    "speed_m_s": 4.2,
+    "outcome": "not good"
+   },
+   {
+    "run": 3,
+    "n": 10,
+    "position": 3,
+    "height_mm": 6.5,
+    "speed_m_s": 3.9,
+    "outcome": "good"
+   },
+   {
+    "run": 4,
+    "n": 1,
+    "position": 4,
+    "height_mm": 11.0,
+    "speed_m_s": 4.5,
+    "outcome": "not good"
+   },
+   {
+    "run": 4,
+    "n": 2,
+    "position": 3,
+    "height_mm": 8.0,
+    "speed_m_s": 3.5,
+    "outcome": "good"
+   },
+   {
+    "run": 4,
+    "n": 3,
+    "position": 4,
+    "height_mm": 13.5,
+    "speed_m_s": 3.6,
+    "outcome": "not good"
+   },
+   {
+    "run": 4,
+    "n": 4,
+    "position": 3,
+    "height_mm": 4.0,
+    "speed_m_s": 3.9,
+    "outcome": "good"
+   },
+   {
+    "run": 4,
+    "n": 5,
+    "position": 4,
+    "height_mm": 8.5,
+    "speed_m_s": 4.1,
+    "outcome": "good"
+   },
+   {
+    "run": 4,
+    "n": 6,
+    "position": 5,
+    "height_mm": 6.0,
+    "speed_m_s": 4.3,
+    "outcome": "not good"
+   },
+   {
+    "run": 4,
+    "n": 7,
+    "position": 4,
+    "height_mm": 2.5,
+    "speed_m_s": 4.0,
+    "outcome": "not good"
+   },
+   {
+    "run": 4,
+    "n": 8,
+    "position": 3,
+    "height_mm": 2.5,
+    "speed_m_s": 3.8,
+    "outcome": "not good"
+   },
+   {
+    "run": 4,
+    "n": 9,
+    "position": 2,
+    "height_mm": 2.0,
+    "speed_m_s": 2.8,
+    "outcome": "not good"
+   },
+   {
+    "run": 4,
+    "n": 10,
+    "position": 1,
+    "height_mm": 6.5,
+    "speed_m_s": 1.5,
+    "outcome": "good"
+   },
+   {
+    "run": 5,
+    "n": 1,
+    "position": 4,
+    "height_mm": 4.5,
+    "speed_m_s": 4.1,
+    "outcome": "not good"
+   },
+   {
+    "run": 5,
+    "n": 2,
+    "position": 3,
+    "height_mm": 7.0,
+    "speed_m_s": 3.4,
+    "outcome": "good"
+   },
+   {
+    "run": 5,
+    "n": 3,
+    "position": 4,
+    "height_mm": 9.0,
+    "speed_m_s": 4.1,
+    "outcome": "good"
+   },
+   {
+    "run": 5,
+    "n": 4,
+    "position": 5,
+    "height_mm": 11.0,
+    "speed_m_s": 4.8,
+    "outcome": "good"
+   },
+   {
+    "run": 5,
+    "n": 5,
+    "position": 6,
+    "height_mm": 8.0,
+    "speed_m_s": 5.1,
+    "outcome": "not good"
+   },
+   {
+    "run": 5,
+    "n": 6,
+    "position": 5,
+    "height_mm": 3.0,
+    "speed_m_s": 5.5,
+    "outcome": "not good"
+   },
+   {
+    "run": 5,
+    "n": 7,
+    "position": 4,
+    "height_mm": 4.5,
+    "speed_m_s": 4.5,
+    "outcome": "not good"
+   },
+   {
+    "run": 5,
+    "n": 8,
+    "position": 3,
+    "height_mm": 5.0,
+    "speed_m_s": 4.2,
+    "outcome": "not good"
+   },
+   {
+    "run": 5,
+    "n": 9,
+    "position": 2,
+    "height_mm": 4.0,
+    "speed_m_s": 3.0,
+    "outcome": "good"
+   },
+   {
+    "run": 5,
+    "n": 10,
+    "position": 3,
+    "height_mm": 4.0,
+    "speed_m_s": 4.4,
+    "outcome": "good"
+   },
+   {
+    "run": 6,
+    "n": 1,
+    "position": 4,
+    "height_mm": 9.0,
+    "speed_m_s": 4.1,
+    "outcome": "not good"
+   },
+   {
+    "run": 6,
+    "n": 2,
+    "position": 3,
+    "height_mm": 1.5,
+    "speed_m_s": 4.0,
+    "outcome": "not good"
+   },
+   {
+    "run": 6,
+    "n": 3,
+    "position": 2,
+    "height_mm": 5.5,
+    "speed_m_s": 2.8,
+    "outcome": "good"
+   },
+   {
+    "run": 6,
+    "n": 4,
+    "position": 3,
+    "height_mm": 2.0,
+    "speed_m_s": 4.4,
+    "outcome": "not good"
+   },
+   {
+    "run": 6,
+    "n": 5,
+    "position": 2,
+    "height_mm": 3.5,
+    "speed_m_s": 2.9,
+    "outcome": "good"
+   },
+   {
+    "run": 6,
+    "n": 6,
+    "position": 3,
+    "height_mm": 5.0,
+    "speed_m_s": 4.2,
+    "outcome": "good"
+   },
+   {
+    "run": 6,
+    "n": 7,
+    "position": 4,
+    "height_mm": 8.5,
+    "speed_m_s": 4.8,
+    "outcome": "not good"
+   },
+   {
+    "run": 6,
+    "n": 8,
+    "position": 3,
+    "height_mm": 5.0,
+    "speed_m_s": 4.1,
+    "outcome": "good"
+   },
+   {
+    "run": 6,
+    "n": 9,
+    "position": 4,
+    "height_mm": 10.0,
+    "speed_m_s": 4.4,
+    "outcome": "not good"
+   },
+   {
+    "run": 6,
+    "n": 10,
+    "position": 3,
+    "height_mm": 5.5,
+    "speed_m_s": 4.3,
+    "outcome": "not good"
+   },
+   {
+    "run": 7,
+    "n": 1,
+    "position": 4,
+    "height_mm": 3.0,
+    "speed_m_s": 4.6,
+    "outcome": "not good"
+   },
+   {
+    "run": 7,
+    "n": 2,
+    "position": 3,
+    "height_mm": 2.5,
+    "speed_m_s": 4.3,
+    "outcome": "good"
+   },
+   {
+    "run": 7,
+    "n": 3,
+    "position": 4,
+    "height_mm": 5.5,
+    "speed_m_s": 4.5,
+    "outcome": "good"
+   },
+   {
+    "run": 7,
+    "n": 4,
+    "position": 5,
+    "height_mm": 5.5,
+    "speed_m_s": 5.1,
+    "outcome": "not good"
+   },
+   {
+    "run": 7,
+    "n": 5,
+    "position": 4,
+    "height_mm": 7.0,
+    "speed_m_s": 4.4,
+    "outcome": "not good"
+   },
+   {
+    "run": 7,
+    "n": 6,
+    "position": 3,
+    "height_mm": 4.5,
+    "speed_m_s": 4.1,
+    "outcome": "good"
+   },
+   {
+    "run": 7,
+    "n": 7,
+    "position": 4,
+    "height_mm": 6.5,
+    "speed_m_s": 4.9,
+    "outcome": "not good"
+   },
+   {
+    "run": 7,
+    "n": 8,
+    "position": 3,
+    "height_mm": 5.5,
+    "speed_m_s": 3.5,
+    "outcome": "good"
+   },
+   {
+    "run": 7,
+    "n": 9,
+    "position": 4,
+    "height_mm": 9.0,
+    "speed_m_s": 4.8,
+    "outcome": "not good"
+   },
+   {
+    "run": 7,
+    "n": 10,
+    "position": 3,
+    "height_mm": 5.5,
+    "speed_m_s": 4.0,
+    "outcome": "good"
+   }
+  ]
+ },
+ "f4": {
+  "shots": 20,
+  "good": 8,
+  "by_position": [
+   {
+    "position": 1,
+    "good": 3,
+    "shots": 3,
+    "rate": 1.0,
+    "low": 0.5257903671597814,
+    "high": 1.0
+   },
+   {
+    "position": 2,
+    "good": 5,
+    "shots": 8,
+    "rate": 0.625,
+    "low": 0.3479848512799174,
+    "high": 0.8388315871965567
+   },
+   {
+    "position": 3,
+    "good": 0,
+    "shots": 7,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.2787740319923744
+   },
+   {
+    "position": 4,
+    "good": 0,
+    "shots": 2,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.5749831702367021
+   }
+  ],
+  "points": [
+   {
+    "run": 1,
+    "n": 1,
+    "position": 4,
+    "height_mm": 12.5,
+    "speed_m_s": 3.9,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 2,
+    "position": 3,
+    "height_mm": 10.5,
+    "speed_m_s": 3.8,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 3,
+    "position": 2,
+    "height_mm": 8.5,
+    "speed_m_s": 3.5,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 4,
+    "position": 1,
+    "height_mm": 13.0,
+    "speed_m_s": 2.2,
+    "outcome": "good"
+   },
+   {
+    "run": 1,
+    "n": 5,
+    "position": 2,
+    "height_mm": 10.0,
+    "speed_m_s": 3.2,
+    "outcome": "good"
+   },
+   {
+    "run": 1,
+    "n": 6,
+    "position": 3,
+    "height_mm": 9.5,
+    "speed_m_s": 4.3,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 7,
+    "position": 2,
+    "height_mm": 14.0,
+    "speed_m_s": 2.9,
+    "outcome": "good"
+   },
+   {
+    "run": 1,
+    "n": 8,
+    "position": 3,
+    "height_mm": 10.5,
+    "speed_m_s": 4.1,
+    "outcome": "not good"
+   },
+   {
+    "run": 1,
+    "n": 9,
+    "position": 2,
+    "height_mm": 11.5,
+    "speed_m_s": 3.1,
+    "outcome": "good"
+   },
+   {
+    "run": 1,
+    "n": 10,
+    "position": 3,
+    "height_mm": 14.0,
+    "speed_m_s": 3.5,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 1,
+    "position": 4,
+    "height_mm": 16.0,
+    "speed_m_s": 3.2,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 2,
+    "position": 3,
+    "height_mm": 7.0,
+    "speed_m_s": 4.3,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 3,
+    "position": 2,
+    "height_mm": 8.5,
+    "speed_m_s": 3.7,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 4,
+    "position": 1,
+    "height_mm": 12.0,
+    "speed_m_s": 2.4,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 5,
+    "position": 2,
+    "height_mm": 16.0,
+    "speed_m_s": 2.7,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 6,
+    "position": 1,
+    "height_mm": 14.0,
+    "speed_m_s": 2.2,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 7,
+    "position": 2,
+    "height_mm": 10.5,
+    "speed_m_s": 3.1,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 8,
+    "position": 3,
+    "height_mm": 9.5,
+    "speed_m_s": 3.5,
+    "outcome": "not good"
+   },
+   {
+    "run": 2,
+    "n": 9,
+    "position": 2,
+    "height_mm": 13.0,
+    "speed_m_s": 3.0,
+    "outcome": "good"
+   },
+   {
+    "run": 2,
+    "n": 10,
+    "position": 3,
+    "height_mm": 9.5,
+    "speed_m_s": 4.2,
+    "outcome": "not good"
+   }
+  ]
+ },
+ "pending_last_shots": []
+}

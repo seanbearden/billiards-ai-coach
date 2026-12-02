@@ -1,0 +1,43 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S015,2026-11-06,II,M,S5,1,1,1,foul,,scratch,
+S015,2026-11-06,II,M,S5,2,1,2,miss_position,,,
+S015,2026-11-06,II,M,S5,3,2,1,miss_position,,potted ball,
+S015,2026-11-06,II,M,S5,4,2,2,miss_position,,,
+S015,2026-11-06,II,M,S5,5,3,1,miss_position,,,
+S015,2026-11-06,II,M,S5,6,3,2,success,,,
+S015,2026-11-06,II,M,S5,7,4,1,miss_position,,,
+S015,2026-11-06,II,M,S5,8,4,2,miss_position,,,
+S015,2026-11-06,II,M,S5,9,5,1,miss_position,,,
+S015,2026-11-06,II,M,S5,10,5,2,miss_position,,,
+S015,2026-11-06,II,M,S5,1,1,1,success,,,run=2
+S015,2026-11-06,II,M,S5,2,1,2,success,,,run=2
+S015,2026-11-06,II,M,S5,3,2,1,miss_position,,,run=2
+S015,2026-11-06,II,M,S5,4,2,2,miss_position,,,run=2
+S015,2026-11-06,II,M,S5,5,3,1,success,,,run=2
+S015,2026-11-06,II,M,S5,6,3,2,success,,,run=2
+S015,2026-11-06,II,M,S5,7,4,1,miss_position,,,run=2
+S015,2026-11-06,II,M,S5,8,4,2,miss_position,,,run=2
+S015,2026-11-06,II,M,S5,9,5,1,miss_position,,,run=2
+S015,2026-11-06,II,M,S5,10,5,2,miss_position,,,run=2
+S015,2026-11-06,II,M,S5,1,1,1,miss_position,,,run=3
+S015,2026-11-06,II,M,S5,2,1,2,miss_position,,,run=3
+S015,2026-11-06,II,M,S5,3,2,1,miss_position,,,run=3
+S015,2026-11-06,II,M,S5,4,2,2,miss_position,,,run=3
+S015,2026-11-06,II,M,S5,5,3,1,success,,,run=3
+S015,2026-11-06,II,M,S5,6,3,2,miss_position,,,run=3
+S015,2026-11-06,II,M,S5,7,4,1,miss_position,,,run=3
+S015,2026-11-06,II,M,S5,8,4,2,success,,,run=3
+S015,2026-11-06,II,M,S5,9,5,1,miss_position,,,run=3
+S015,2026-11-06,II,M,S5,10,5,2,miss_position,,potted,run=3
+S015,2026-11-06,VI,,SC,1,1,1,success,,,unscored; blocked
+S015,2026-11-06,VI,,SC,2,1,2,success,,,unscored; blocked
+S015,2026-11-06,VI,,SC,3,2,1,miss_position,,,unscored; blocked
+S015,2026-11-06,VI,,SC,4,2,2,success,,,unscored; blocked
+S015,2026-11-06,VI,,SC,1,1,1,success,,,unscored; blocked; run=2
+S015,2026-11-06,VI,,SC,2,1,2,success,,,unscored; blocked; run=2
+S015,2026-11-06,VI,,SC,3,2,1,miss_position,,,unscored; blocked; run=2
+S015,2026-11-06,VI,,SC,4,2,2,miss_position,,potted,unscored; blocked; run=2
+S015,2026-11-06,VI,,SC,1,1,1,miss_position,,,unscored; blocked; run=3
+S015,2026-11-06,VI,,SC,2,2,1,success,,,unscored; blocked; run=3
+S015,2026-11-06,X,,101A,1,1,1,success,5,,
+S015,2026-11-06,X,,101A,2,2,1,miss_pot,3,,

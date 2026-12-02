@@ -1,0 +1,131 @@
+session_id,date,exam,level,drill,seq,item,sub_attempt,outcome,value,fail_detail,notes
+S017,2026-11-08,I,,F5,1,4,1,miss_position,,wide,cb=toward-head
+S017,2026-11-08,I,,F5,2,3,1,miss_position,,short,cb=toward-head
+S017,2026-11-08,I,,F5,3,2,1,success,,,cb=toward-head
+S017,2026-11-08,I,,F5,4,3,1,success,,,cb=toward-head
+S017,2026-11-08,I,,F5,5,4,1,miss_pot,,,cb=toward-head
+S017,2026-11-08,I,,F5,6,3,1,miss_position,,long,cb=toward-head
+S017,2026-11-08,I,,F5,7,2,1,miss_pot,,,cb=toward-head
+S017,2026-11-08,I,,F5,8,1,1,miss_position,,wide,cb=toward-head
+S017,2026-11-08,I,,F5,9,1,1,success,,,cb=toward-head
+S017,2026-11-08,I,,F5,10,2,1,miss_pot,,,cb=toward-head
+S017,2026-11-08,I,,F5,1,4,1,miss_pot,,,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,2,3,1,success,,,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,3,4,1,miss_pot,,,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,4,3,1,miss_pot,,,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,5,2,1,miss_pot,,,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,6,1,1,miss_pot,,,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,7,1,1,success,,,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,8,2,1,miss_position,,short,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,9,1,1,miss_position,,wide,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,10,1,1,miss_position,,long,cb=toward-head; run=2
+S017,2026-11-08,I,,F5,1,4,1,miss_pot,,,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,2,3,1,miss_position,,short,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,3,2,1,miss_position,,long,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,4,1,1,miss_position,,wide,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,5,1,1,miss_pot,,,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,6,1,1,success,,,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,7,2,1,success,,,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,8,3,1,miss_pot,,,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,9,2,1,success,,,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,10,3,1,miss_position,,long,cb=toward-head; run=3
+S017,2026-11-08,I,,F5,1,4,1,miss_pot,,,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,2,3,1,foul,,scratch,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,3,2,1,miss_position,,wide,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,4,1,1,miss_position,,wide,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,5,1,1,miss_position,,long,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,6,1,1,success,,,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,7,2,1,miss_position,,long,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,8,1,1,miss_position,,long,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,9,1,1,miss_position,,long,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,10,1,1,success,,,cb=toward-head; run=4
+S017,2026-11-08,I,,F5,1,4,1,success,,,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,2,5,1,success,,,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,3,6,1,miss_position,,short,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,4,5,1,miss_pot,,,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,5,4,1,miss_position,,wide,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,6,3,1,miss_position,,short,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,7,2,1,miss_position,,long,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,8,1,1,miss_pot,,,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,9,1,1,miss_position,,long,cb=toward-head; run=5
+S017,2026-11-08,I,,F5,10,1,1,success,,,cb=toward-head; run=5
+S017,2026-11-08,I,,F4,1,4,1,miss_position,,,
+S017,2026-11-08,I,,F4,2,3,1,miss_position,,,
+S017,2026-11-08,I,,F4,3,2,1,miss_position,,,
+S017,2026-11-08,I,,F4,4,1,1,miss_position,,,
+S017,2026-11-08,I,,F4,5,1,1,miss_position,,,
+S017,2026-11-08,I,,F4,6,1,1,success,,,
+S017,2026-11-08,I,,F4,7,2,1,success,,,
+S017,2026-11-08,I,,F4,8,3,1,success,,,
+S017,2026-11-08,I,,F4,9,4,1,miss_position,,,
+S017,2026-11-08,I,,F4,10,3,1,miss_position,,,
+S017,2026-11-08,I,,F4,1,4,1,miss_position,,,run=2
+S017,2026-11-08,I,,F4,2,3,1,success,,,run=2
+S017,2026-11-08,I,,F4,3,4,1,miss_position,,,run=2
+S017,2026-11-08,I,,F4,4,3,1,miss_position,,,run=2
+S017,2026-11-08,I,,F4,5,2,1,foul,,ball jumped off table,run=2
+S017,2026-11-08,I,,F4,6,1,1,success,,,run=2
+S017,2026-11-08,I,,F4,7,2,1,miss_position,,,run=2
+S017,2026-11-08,I,,F4,8,1,1,success,,,run=2
+S017,2026-11-08,I,,F4,9,2,1,miss_position,,,run=2
+S017,2026-11-08,I,,F4,10,1,1,success,,,run=2
+S017,2026-11-08,I,,F1,1,4,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F1,2,5,1,miss_pot,,,pocket=foot-right
+S017,2026-11-08,I,,F1,3,4,1,miss_pot,,,pocket=foot-right
+S017,2026-11-08,I,,F1,4,3,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F1,5,4,1,miss_pot,,,pocket=foot-right
+S017,2026-11-08,I,,F1,6,3,1,miss_pot,,,pocket=foot-right
+S017,2026-11-08,I,,F1,7,2,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F1,8,3,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F1,9,4,1,miss_pot,,,pocket=foot-right
+S017,2026-11-08,I,,F1,10,3,1,miss_pot,,,pocket=foot-right
+S017,2026-11-08,I,,F2,1,4,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F2,2,5,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F2,3,6,1,miss_position,,,pocket=foot-right
+S017,2026-11-08,I,,F2,4,5,1,miss_position,,,pocket=foot-right
+S017,2026-11-08,I,,F2,5,4,1,miss_pot,,,pocket=foot-right
+S017,2026-11-08,I,,F2,6,3,1,miss_position,,,pocket=foot-right
+S017,2026-11-08,I,,F2,7,2,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F2,8,3,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F2,9,4,1,success,,,pocket=foot-right
+S017,2026-11-08,I,,F2,10,5,1,miss_position,,,pocket=foot-right
+S017,2026-11-08,I,,F3,1,4,1,miss_pot,,,pocket=foot-left
+S017,2026-11-08,I,,F3,2,3,1,miss_position,,,pocket=foot-left
+S017,2026-11-08,I,,F3,3,2,1,success,,,pocket=foot-left
+S017,2026-11-08,I,,F3,4,3,1,success,,,pocket=foot-left
+S017,2026-11-08,I,,F3,5,4,1,success,,,pocket=foot-left
+S017,2026-11-08,I,,F3,6,5,1,success,,,pocket=foot-left
+S017,2026-11-08,I,,F3,7,6,1,miss_position,,,pocket=foot-left
+S017,2026-11-08,I,,F3,8,5,1,miss_pot,,,pocket=foot-left
+S017,2026-11-08,I,,F3,9,4,1,success,,,pocket=foot-left
+S017,2026-11-08,I,,F3,10,5,1,miss_pot,,,pocket=foot-left
+S017,2026-11-08,I,,F4,1,4,1,miss_position,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,2,3,1,miss_position,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,3,2,1,miss_position,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,4,1,1,success,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,5,2,1,success,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,6,3,1,miss_position,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,7,2,1,miss_position,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,8,1,1,miss_position,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,9,1,1,miss_position,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F4,10,1,1,success,,,pocket=foot-left; run=3
+S017,2026-11-08,I,,F5,1,4,1,success,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,2,5,1,miss_position,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,3,4,1,miss_pot,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,4,3,1,miss_pot,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,5,2,1,miss_position,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,6,1,1,success,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,7,2,1,miss_position,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,8,1,1,miss_position,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,9,1,1,miss_position,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F5,10,1,1,miss_pot,,,pocket=foot-left; run=6
+S017,2026-11-08,I,,F6,1,1,1,miss_pot,,,
+S017,2026-11-08,I,,F6,2,2,1,miss_pot,,,
+S017,2026-11-08,I,,F6,3,3,1,miss_pot,,,
+S017,2026-11-08,I,,F6,4,4,1,miss_pot,,,
+S017,2026-11-08,I,,F6,5,5,1,miss_pot,,,
+S017,2026-11-08,I,,F6,6,6,1,success,,,
+S017,2026-11-08,I,,F6,7,7,1,miss_pot,,,
+S017,2026-11-08,I,,F6,8,8,1,miss_pot,,,
+S017,2026-11-08,I,,F6,9,9,1,miss_pot,,,
+S017,2026-11-08,I,,F6,10,10,1,miss_pot,,,

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+out/
+# stroke video: clips, tracks and model files are never committed
+stroke_video/clips/
+stroke_video/out/
+stroke_video/models/*.task
+*.MOV
+*.mov
+*.mp4
