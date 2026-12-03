@@ -12,3 +12,7 @@ stroke_video/models/*.task
 *.MOV
 *.mov
 *.mp4
+stroke_video/narrated_film/voice/
+stroke_video/narrated_film/src/
+stroke_video/narrated_film/cache/
+*.wav

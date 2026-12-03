@@ -31,4 +31,5 @@ ignore = ["B905"]  # zip() calls predate strict=; lengths are checked where it m
 [tool.ruff.lint.per-file-ignores]
 "src/bu_weekly_digest.py" = ["E501"]  # embedded HTML/CSS
 # Research scripts from the video pipeline: correctness rules only, style left as written.
+"stroke_video/narrated_film/**" = ["F401", "E501", "E701", "E702", "E731", "E741", "E402", "I001", "B007", "B023", "UP031", "F841"]  # modules re-export helpers to the scene files
 "stroke_video/**" = ["E501", "E701", "E702", "E703", "E731", "E741", "E401", "E402", "F403", "F405", "I001", "B007", "B023", "B905", "UP031", "UP034", "W291", "F841"]

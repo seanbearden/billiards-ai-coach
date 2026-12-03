@@ -102,6 +102,7 @@ The raw clips (about 12.6 GB) aren't published. The video pipeline's unit tests 
 ```
 stroke_video/               video pipeline: tracking, contact-height and stop-shot models, figures, reproducibility checks
 stroke_video/f2_in_drill/   video filmed inside the F2/F4 ladders: per-shot measurements joined to drill outcomes, held-out test
+stroke_video/narrated_film/ renders a narrated analysis film from the footage, with overlays checked against every frame
 src/                        scoring engine, skill model, weakness report, analysis export, weekly digest
 tests/                      tests for the engine and the skill model
 data/                       real shot log: 2,796 shots, 29 sessions (see data/README.md)
@@ -112,6 +113,7 @@ examples/                   figures, the in-drill video report, a weekly digest,
 ## Engineering notes
 
 - **Reproducible to the byte.** A clean re-run of the full 16-stage video pipeline from the 90 clips reproduced 515 of 516 result files byte for byte (the other was an intended fix). `compare.py` checks a run against a reference, and model files are pinned by SHA-256.
+- **Overlays are measured, not assumed.** Ball outlines are fitted to each frame's own edge points (a glossy ball's reflections bias a fitted circle high and small), and the film build fails if an outline is more than 0.8 px off or a cue line more than 1.5 px off. See [`stroke_video/narrated_film/README.md`](stroke_video/narrated_film/README.md).
 - **Measurement limits are stated, not hidden.** Heights read to about 2 mm, speeds to 5 to 10%. Left/right can't be seen from the side camera. Findings on fewer than 30 shots are marked thin.
 - **Built with an AI pair.** I designed and ran the experiments with Claude (Anthropic), which logged drills at the table, wrote and tested the pipeline, and ran the analyses under rules that keep the numbers honest: scores only from code with tests, one variable per test, and the test fixed before the data is read. The drill protocol is in [`docs/drill-protocol.md`](docs/drill-protocol.md).
 
