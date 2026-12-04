@@ -103,7 +103,7 @@ def _solve(mat: list[list[float]], vec: list[float]) -> list[float]:
         for r in range(n):
             if r != col and a[r][col]:
                 f = a[r][col]
-                a[r] = [v - f * w for v, w in zip(a[r], a[col], strict=False)]
+                a[r] = [v - f * w for v, w in zip(a[r], a[col])]
     return [a[i][n] for i in range(n)]
 
 
@@ -175,12 +175,12 @@ def fit_family(shots: list[tuple[str, int, bool]],
             new = _solve(xtx, xtz)
         except ValueError:
             return None
-        delta = [n - b for n, b in zip(new, beta, strict=False)]
+        delta = [n - b for n, b in zip(new, beta)]
         step = max(abs(d) for d in delta)
         if step > 2.0:                               # trust region: IRLS can
             scale = 2.0 / step                       # overshoot from far starts
             delta = [d * scale for d in delta]
-        beta = [b + d for b, d in zip(beta, delta, strict=False)]
+        beta = [b + d for b, d in zip(beta, delta)]
         if step < 1e-9:
             break
     b = beta[-1]

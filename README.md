@@ -53,7 +53,7 @@ flowchart LR
 
 The video is only useful because the drill data is trustworthy and modelled properly.
 
-- **Scoring engine** ([`src/bu_scoring.py`](src/bu_scoring.py), standard library only, 86 tests). It replays the shot log and scores BU Exams I–VIII, the SFBA progressive ladders, clinic run-outs and supplemental drills. Drill scores and session totals are *always* rebuilt from the shots and never entered by hand, and `check` validates the whole dataset.
+- **Scoring engine** ([`src/bu_scoring.py`](src/bu_scoring.py), standard library only, 90 tests). It replays the shot log and scores BU Exams I–VIII, the SFBA progressive ladders, clinic run-outs and supplemental drills. Drill scores and session totals are *always* rebuilt from the shots and never entered by hand, and `check` validates the whole dataset.
 - **Skill model** ([`src/bu_skill_model.py`](src/bu_skill_model.py)). Each Exam I progressive is a ±1 up-down staircase that converges on the level where P(success) = 0.5 (Wetherill & Levitt, 1965). A single final position is one noisy realisation of that threshold. The model pools every shot into P(success | level) = σ(β₀ + β₁·level), fitted by IRLS, and reports the frontier θ = −β₀/β₁ with a delta-method SE:
 
   ```math
@@ -87,7 +87,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -e ".[analysis,dev]"
 pip install -r stroke_video/requirements.txt     # pinned: reproduces the published numbers exactly
 
-pytest                                            # engine, skill model, video pipeline (177 tests)
+pytest                                            # engine, skill model, video pipeline (181 tests)
 python stroke_video/f2_in_drill/f2_session.py     # every number in the in-drill stop-shot analysis
 python src/bu_scoring.py check data --full        # consistency check of the real dataset
 python examples/make_video_drill_figure.py        # the figure at the top of this page
@@ -105,7 +105,7 @@ stroke_video/f2_in_drill/   video filmed inside the F2/F4 ladders: per-shot meas
 stroke_video/narrated_film/ renders a narrated analysis film from the footage, with overlays checked against every frame
 src/                        scoring engine, skill model, weakness report, analysis export, weekly digest
 tests/                      tests for the engine and the skill model
-data/                       real shot log: 2,796 shots, 29 sessions (see data/README.md)
+data/                       scrubbed snapshot of the real shot log: 2,796 shots, 29 sessions (see data/README.md)
 docs/                       stroke-video procedure; drill protocol and data dictionary
 examples/                   figures, the in-drill video report, a weekly digest, the skill plan feed
 ```
@@ -114,8 +114,9 @@ examples/                   figures, the in-drill video report, a weekly digest,
 
 - **Reproducible to the byte.** A clean re-run of the full 16-stage video pipeline from the 90 clips reproduced 515 of 516 result files byte for byte (the other was an intended fix). `compare.py` checks a run against a reference, and model files are pinned by SHA-256.
 - **Overlays are measured, not assumed.** Ball outlines are fitted to each frame's own edge points (a glossy ball's reflections bias a fitted circle high and small), and the film build fails if an outline is more than 0.8 px off or a cue line more than 1.5 px off. See [`stroke_video/narrated_film/README.md`](stroke_video/narrated_film/README.md).
+- **The data has its own repository and CI.** The live shot log sits in a private git repository: one immutable CSV per session, with the drill scores and session records derived by the engine and never typed. Every save is one commit, and CI runs the engine tests, a full consistency check and a guard that refuses edits to closed sessions. `data/` here is a scrubbed snapshot of it.
 - **Measurement limits are stated, not hidden.** Heights read to about 2 mm, speeds to 5 to 10%. Left/right can't be seen from the side camera. Findings on fewer than 30 shots are marked thin.
-- **Built with an AI pair.** I designed and ran the experiments with Claude (Anthropic), which logged drills at the table, wrote and tested the pipeline, and ran the analyses under rules that keep the numbers honest: scores only from code with tests, one variable per test, and the test fixed before the data is read. The drill protocol is in [`docs/drill-protocol.md`](docs/drill-protocol.md).
+- **Built with an AI pair.** I designed and ran the experiments with Claude (Anthropic), which read each run's results from the video, wrote and tested the pipeline, and ran the analyses under rules that keep the numbers honest: scores only from code with tests, one variable per test, and the test fixed before the data is read. The drill protocol is in [`docs/drill-protocol.md`](docs/drill-protocol.md).
 
 ## Sources and credit
 

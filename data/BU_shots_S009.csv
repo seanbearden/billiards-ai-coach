@@ -59,3 +59,23 @@ S009,2026-09-04,I,,F8,17,5,1,success,,,pocket=head-left; run=3
 S009,2026-09-04,I,,F8,18,5,2,success,,,pocket=head-left; run=3
 S009,2026-09-04,I,,F8,19,5,3,success,,,pocket=head-left; run=3
 S009,2026-09-04,I,,F8,20,5,4,success,,,pocket=head-left; run=3
+S009,2026-09-04,X,,V156,1,1,1,success,3,"z,p,l",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,2,2,1,success,3,"s,p,r",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,3,3,1,success,3,"r,z,l",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,4,4,1,success,5,"r,z,s,c,l",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,5,5,1,success,2,"l,r",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,6,6,1,success,3,"s,r,z",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,7,7,1,success,4,"r,z,l,s",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,8,8,1,success,3,"r,s,l",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,9,9,1,success,4,"l,p,z,r",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,V156,10,10,1,success,3,"s,l,z",VEPP 156 break; interleaved with GH9 rack of same number
+S009,2026-09-04,X,,GH9,1,1,1,miss_pot,0,remove=6,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,2,2,1,miss_pot,1,remove=6,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,3,3,1,success,4,remove=6,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,4,4,1,miss_pot,1,remove=5,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,5,5,1,miss_pot,3,remove=5,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,6,6,1,foul,1,"remove=5; scratch on the second ball, ball on the foul not counted","9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,7,7,1,miss_pot,3,remove=5,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,8,8,1,miss_pot,2,remove=5,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,9,9,1,miss_pot,1,remove=5,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"
+S009,2026-09-04,X,,GH9,10,10,1,miss_pot,1,remove=5,"9-ball ghost, lowest removed, 9 respots; break scored as V156 break of same number"

@@ -63,6 +63,7 @@ Storage (Drive folder "BU Billiards Training")
 from __future__ import annotations
 
 import re
+import sys
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from statistics import median
@@ -1286,7 +1287,7 @@ def split_shard_parts(text: str,
 
     instances: list[list[str]] = []
     prev_key: GroupKey | None = None
-    for rec, ln in zip(records, lines[1:], strict=False):
+    for rec, ln in zip(records, lines[1:]):
         key = (rec.session_id, rec.exam, rec.level, rec.drill,
                run_of(rec.notes))
         if key != prev_key:
@@ -1498,6 +1499,9 @@ def append_session_row(directory: str, row: dict,
     last = files[-1]
     last_rows = _read_master(directory, last, SESSIONS_HEADER)
     text = sessions_csv([*last_rows, row])
+    if max_bytes <= 0:
+        # repo layout (git, 2026-12-03): no write ceiling, never a new part
+        max_bytes = sys.maxsize
     if len(text.encode("utf-8")) > max_bytes:
         m = SESSIONS_RE.match(last)
         if m is None or m.group(1) is None:
@@ -1613,6 +1617,9 @@ def plan_drill_scores(directory: str, shots: Iterable[ShotRecord],
 
     files = list_drill_score_files(directory)
     mono = files == [DRILL_SCORES_FILE]
+    if max_bytes <= 0:
+        # repo layout (git, 2026-12-03): no write ceiling, never split
+        max_bytes = sys.maxsize
     live_text: dict[str, str] = {}
     parts: list[list[DrillScore]] = []
     for name in files:
@@ -1684,7 +1691,7 @@ def plan_drill_scores(directory: str, shots: Iterable[ShotRecord],
     else:
         titles = [drill_scores_title(i + 1) for i in range(len(new_parts))]
     steps: list[MasterWrite] = []
-    for title, rows in zip(titles, new_parts, strict=False):
+    for title, rows in zip(titles, new_parts):
         text = drill_scores_csv(rows)
         if mono and title == drill_scores_title(1):
             same = text == live_text[DRILL_SCORES_FILE]
@@ -1721,6 +1728,12 @@ def describe_drill_score_plan(steps: Iterable[MasterWrite]) -> list[str]:
     """One line per step: what to do on Drive, in order."""
     out = []
     for st in steps:
+        if st.title == DRILL_SCORES_FILE and st.action in ("unchanged", "replace"):
+            # repo layout (git): the file in <dir> is the result; commit it
+            what = ("UNCHANGED" if st.action == "unchanged"
+                    else "UPDATED    (commit the file)")
+            out.append(f"{st.title}: {st.size} B, {st.rows} rows — {what}")
+            continue
         what = {
             "unchanged": "UNCHANGED  (no Drive call)",
             "create": "CREATE     create_file with this text",
@@ -1838,8 +1851,10 @@ def check_consistency(directory: str, full: bool = False) -> list[str]:
     ceiling = int(SHARD_PART_MAX_BYTES * CEILING_WARN_FRACTION)
     # drill-scores parts before the last are closed (plan_drill_scores never
     # adds a session to them), so only the last one can approach the ceiling
-    for name in [*list_session_files(directory),
-                 list_drill_score_files(directory)[-1]]:
+    # the single-file repo layout (git) has no ceiling, so only parts count
+    for name in [n for n in [*list_session_files(directory),
+                             list_drill_score_files(directory)[-1]]
+                 if n not in (SESSIONS_FILE, DRILL_SCORES_FILE)]:
         size = os.path.getsize(os.path.join(directory, name))
         if size > ceiling:
             warn(f"{name}: {size} B is approaching the write ceiling "
@@ -1985,7 +2000,7 @@ if __name__ == "__main__":
         print(f"{n} Drive change(s) for the drill-scores master, in the "
               "order listed")
         sys.exit(0)
-    if len(sys.argv) == 4 and sys.argv[1] == "add-session":
+    if len(sys.argv) in (4, 5) and sys.argv[1] == "add-session":
         # python bu_scoring.py add-session <dir with shard + sessions parts> <row.csv>
         # row.csv = SESSIONS_HEADER + exactly one row. Appends it to the
         # last live sessions part (or opens the next part when that would
@@ -1999,7 +2014,8 @@ if __name__ == "__main__":
             rows = list(reader)
         if len(rows) != 1:
             sys.exit(f"{sys.argv[3]}: expected exactly one row, got {len(rows)}")
-        title, text = append_session_row(sys.argv[2], rows[0])
+        limit = int(sys.argv[4]) if len(sys.argv) > 4 else SHARD_PART_MAX_BYTES
+        title, text = append_session_row(sys.argv[2], rows[0], limit)
         print(f"{title}: {len(text.encode())} B, {text.count(chr(10)) - 1} rows")
         sys.exit(0)
     if len(sys.argv) in (3, 4) and sys.argv[1] == "check":
@@ -2022,4 +2038,5 @@ if __name__ == "__main__":
     print("       python bu_scoring.py fields <BU_shots_Snnn.csv | shard-dir>")
     print("       python bu_scoring.py rebuild-scores <dir with drill-scores file(s) + shards> [max_bytes]")
     print("       python bu_scoring.py check <dir with shards + both masters> [--full]")
-    print("       python bu_scoring.py add-session <dir> <row.csv>  (header + one row)")
+    print("       python bu_scoring.py add-session <dir> <row.csv> [max_bytes]  (header + one row)")
+    print("       max_bytes 0 = repo layout: one file per master, no ceiling, never split")

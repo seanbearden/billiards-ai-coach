@@ -1640,7 +1640,7 @@ def selftest() -> None:
     scores = ("session_id,date,exam,level,drill,score,max,final_position,bonus,n_shots,notes\n"
               + "".join(f"S001,2026-08-26,I,,F{i},{v},{10 if i < 7 else 20},{v if i < 6 else ''},"
                         f"{0 if i < 6 else ''},{10 if i < 7 else 20},\n"
-                        for i, v in zip(range(1, 9), (4, 2, 4, 1, 1, 5, 2, 0), strict=False))
+                        for i, v in zip(range(1, 9), (4, 2, 4, 1, 1, 5, 2, 0)))
               + "S002,2026-08-27,X,,1B,2,7,2,,10,\"SFBA ladder, start 4\"\n"
               + "S002,2026-08-27,X,,1B,4,7,4,,10,\"SFBA ladder, start 2; run=2\"\n"
               + "S003,2026-09-01,I,,F5,2,10,2,0,10,run=2\n"

@@ -90,7 +90,7 @@ def wilson_interval(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
 
 def _ci_plot(ax, xs, ks, ns):
     ps, lo_e, hi_e = [], [], []
-    for k, n in zip(ks, ns, strict=False):
+    for k, n in zip(ks, ns):
         lo, hi = wilson_interval(k, n)
         p = k / n
         ps.append(p)
@@ -234,7 +234,7 @@ def plot_position_curves(df: pd.DataFrame, out: Path) -> None:
     if prog.empty:
         return
     fig, axes = plt.subplots(1, 5, figsize=(15, 3.2), sharey=True)
-    for ax, drill in zip(axes, PROGRESSIVE_DRILLS, strict=False):
+    for ax, drill in zip(axes, PROGRESSIVE_DRILLS):
         stats = (prog[prog["drill"] == drill]
                  .groupby("item")["success"].agg(["sum", "count"]))
         stats = stats[stats["count"] > 0]
@@ -291,7 +291,7 @@ def plot_exam_i_items(df: pd.DataFrame, out: Path) -> None:
     specs = [("F6", "shot", range(1, 11)), ("F7", "target ball", range(1, 11)),
              ("F8", "target", range(1, 6))]
     fig, axes = plt.subplots(1, 3, figsize=(13, 3.4))
-    for ax, (drill, label, rng) in zip(axes, specs, strict=False):
+    for ax, (drill, label, rng) in zip(axes, specs):
         stats = (d1[d1["drill"] == drill]
                  .groupby("item")["success"].agg(["sum", "count"])
                  .reindex(rng).dropna())
@@ -416,7 +416,7 @@ def geometry_tables(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
             key = key if isinstance(key, tuple) else (key,)
             names = (grouped.keys if isinstance(grouped.keys, list)
                      else [grouped.keys])
-            rows.append({**dict(zip(names, key, strict=False)), "attempts": n,
+            rows.append({**dict(zip(names, key)), "attempts": n,
                          "successes": k, "success_rate": round(k / n, 3),
                          "wilson_95": f"[{lo:.2f}, {hi:.2f}]",
                          "small_n": "*" if n < 20 else ""})

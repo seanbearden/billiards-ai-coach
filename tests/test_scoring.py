@@ -102,7 +102,7 @@ def _prog_shots(drill: str, outcomes: list[str]) -> list[ShotRecord]:
     sim = simulate_progressive([o == "success" for o in outcomes])
     return [
         ShotRecord(SID, DATE, "I", "", drill, i + 1, pos, 1, out)
-        for i, (pos, out) in enumerate(zip(sim.attempted_positions, outcomes, strict=False))
+        for i, (pos, out) in enumerate(zip(sim.attempted_positions, outcomes))
     ]
 
 
@@ -902,7 +902,7 @@ def _consistent_dir(d, sharded_sessions=False):
 def _session_row(**over):
     """A sessions-master row dict for S004 of _SHOTS_TEXT, with overrides."""
     from bu_scoring import SESSIONS_HEADER
-    row = dict(zip(SESSIONS_HEADER.split(","), _S004_ROW.split(","), strict=False))
+    row = dict(zip(SESSIONS_HEADER.split(","), _S004_ROW.split(",")))
     row.update(over)
     return row
 
@@ -1149,7 +1149,7 @@ def test_append_session_row_appends_to_last_part():
     with tempfile.TemporaryDirectory() as d:
         _consistent_dir(d, sharded_sessions=True)
         os.remove(os.path.join(d, sessions_title(2)))       # S007 row not yet saved
-        row = dict(zip(SESSIONS_HEADER.split(","), _S007_ROW.split(","), strict=False))
+        row = dict(zip(SESSIONS_HEADER.split(","), _S007_ROW.split(",")))
         title, text = append_session_row(d, row)
         assert title == sessions_title(1)
         assert text == SESSIONS_HEADER + "\n" + _S004_ROW + "\n" + _S007_ROW + "\n"
@@ -1169,7 +1169,7 @@ def test_append_session_row_opens_next_part_on_overflow():
     with tempfile.TemporaryDirectory() as d:
         _consistent_dir(d, sharded_sessions=True)
         os.remove(os.path.join(d, sessions_title(2)))
-        row = dict(zip(SESSIONS_HEADER.split(","), _S007_ROW.split(","), strict=False))
+        row = dict(zip(SESSIONS_HEADER.split(","), _S007_ROW.split(",")))
         p1 = open(os.path.join(d, sessions_title(1))).read()
         title, text = append_session_row(d, row, max_bytes=len(p1) + 10)
         assert title == sessions_title(2)
@@ -1187,7 +1187,7 @@ def test_append_session_row_monolith_overflow_asks_for_rename():
         _consistent_dir(d)                                  # monolithic layout
         with open(os.path.join(d, SESSIONS_FILE), "w") as fh:
             fh.write(SESSIONS_HEADER + "\n" + _S004_ROW + "\n")
-        row = dict(zip(SESSIONS_HEADER.split(","), _S007_ROW.split(","), strict=False))
+        row = dict(zip(SESSIONS_HEADER.split(","), _S007_ROW.split(",")))
         with pytest.raises(ValueError, match="rename it to BU_sessions_p1.csv"):
             append_session_row(d, row, max_bytes=200)
         # fits: the monolith is simply extended
@@ -1550,6 +1550,78 @@ def test_rebuild_scores_cli_writes_parts_and_prints_drive_calls():
         chk = subprocess.run([sys.executable, engine, "check", d],
                              capture_output=True, text=True, check=False)
         assert chk.returncode == 0, chk.stdout
+
+
+# --- Repo layout (git, 2026-12-03): max_bytes 0 = one file, no ceiling ------
+
+def test_rebuild_max_bytes_zero_keeps_one_file_however_large():
+    import tempfile
+
+    from bu_scoring import DRILL_SCORES_FILE, apply_drill_score_plan, check_consistency, load_shots, plan_drill_scores
+    with tempfile.TemporaryDirectory() as d:
+        # the same set-up that splits at a small limit (see the overflow test)
+        texts = _scores_dir(d, ["S004", "S005", "S006"],
+                            shards=["S004", "S005", "S006", "S008"])
+        assert len(texts[DRILL_SCORES_FILE].encode()) > 100
+        plan = plan_drill_scores(d, load_shots(d), 0)
+        assert [(s.action, s.title) for s in plan] == [("replace", DRILL_SCORES_FILE)]
+        assert plan[0].text.count("\nS008,") == 2
+        apply_drill_score_plan(d, plan)
+        assert check_consistency(d, full=True) == []
+        again = plan_drill_scores(d, load_shots(d), 0)
+        assert [s.action for s in again] == ["unchanged"]
+
+
+def test_append_session_row_max_bytes_zero_never_opens_a_part():
+    import os
+    import tempfile
+
+    from bu_scoring import SESSIONS_FILE, SESSIONS_HEADER, append_session_row
+    with tempfile.TemporaryDirectory() as d:
+        _consistent_dir(d)                                  # monolithic layout
+        with open(os.path.join(d, SESSIONS_FILE), "w") as fh:
+            fh.write(SESSIONS_HEADER + "\n" + _S004_ROW + "\n")
+        row = dict(zip(SESSIONS_HEADER.split(","), _S007_ROW.split(",")))
+        title, text = append_session_row(d, row, max_bytes=0)
+        assert title == SESSIONS_FILE
+        assert text == SESSIONS_HEADER + "\n" + _S004_ROW + "\n" + _S007_ROW + "\n"
+        assert sorted(n for n in os.listdir(d) if n.startswith("BU_sessions")) == [
+            SESSIONS_FILE]
+
+
+def test_add_session_cli_accepts_max_bytes_zero():
+    import os
+    import subprocess
+    import sys
+    import tempfile
+
+    import bu_scoring as _eng
+    from bu_scoring import SESSIONS_FILE, SESSIONS_HEADER
+    engine = os.path.abspath(_eng.__file__)
+    with tempfile.TemporaryDirectory() as d:
+        _consistent_dir(d)
+        with open(os.path.join(d, SESSIONS_FILE), "w") as fh:
+            fh.write(SESSIONS_HEADER + "\n" + _S004_ROW + "\n")
+        row = os.path.join(d, "row_S007.csv")
+        with open(row, "w") as fh:
+            fh.write(SESSIONS_HEADER + "\n" + _S007_ROW + "\n")
+        out = subprocess.run([sys.executable, engine, "add-session", d, row, "0"],
+                             capture_output=True, text=True, check=True).stdout
+        assert out.startswith(SESSIONS_FILE + ":") and "2 rows" in out
+
+
+def test_check_has_no_write_ceiling_for_single_file_masters():
+    import os
+    import tempfile
+
+    from bu_scoring import SESSIONS_FILE, SESSIONS_HEADER, SHARD_PART_MAX_BYTES, check_consistency
+    with tempfile.TemporaryDirectory() as d:
+        _consistent_dir(d)                                  # monolithic layout
+        big = _S004_ROW.replace("kick drill twice", "kick drill " + "x" * SHARD_PART_MAX_BYTES)
+        with open(os.path.join(d, SESSIONS_FILE), "w") as fh:
+            fh.write(SESSIONS_HEADER + "\n" + big + "\n" + _S007_ROW + "\n")
+        assert os.path.getsize(os.path.join(d, SESSIONS_FILE)) > SHARD_PART_MAX_BYTES
+        assert not [f for f in check_consistency(d) if "ceiling" in f]
 
 
 if __name__ == "__main__":

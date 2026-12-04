@@ -1,10 +1,11 @@
 # Billiards Practice Protocol & Data Dictionary
 ## (practice-first; BU Exams I–VIII as assessments)
 
-Reference for live drill-tracking sessions with Claude. Keep this file in the
-Claude project knowledge alongside the BU exam PDFs (which hold the table
-setups and shot diagrams; this document holds the tracking and scoring
-contract).
+The contract between the player and Claude for recording drill sessions:
+how results are captured (filmed runs first, calls as the fallback), the
+per-exam scoring rules, the data dictionary, and how a session is saved to
+the data repository. The BU exam PDFs hold the table set-ups and diagrams;
+this document holds the recording and scoring contract.
 
 ## 1. Roles & philosophy
 
@@ -30,32 +31,49 @@ logistic fit P(success|level) = σ(β₀+β₁·level) and reporting the frontie
 2-easier/1-harder) target other quantiles (67% there). Run drills on
 both sides under different `pocket=` tags to quantify the weak side.
 
-You shoot; Claude is the state machine and scribe. Claude tracks the current
-exam, drill, item/position, attempt counts, running score, and any
-lock/transition conditions, and records every attempt with its failure mode.
-Ask "status" any time.
+**Recording: filmed runs first.** The default is one video per run, with
+no calls sent while shooting. Claude reads the results from the video: on
+a ladder, each shot's result from the next set-up position, and the run's
+last shot from the player's thumbs up (good) or down (not good) to the
+camera. The stroke-video pipeline measures every shot in the same clips,
+so every measured stroke has a score. Video runs inside drills and exams,
+never as separate filming sessions.
+
+When calls are sent instead (typed or spoken, §3), Claude is the state
+machine and scribe: it tracks the exam, drill, item/position, attempt
+counts, running score and any lock/transition conditions, and records
+every attempt with its failure mode. Ask "status" any time.
 
 ## 2. Session lifecycle
 
-- "Start session" → Claude assigns `session_id` (`Snnn`), confirms date, and
-  asks mode: **official exam** (full exam, in order, no mid-drill coaching)
-  or **practice** (any subset; coaching allowed). In the same breath Claude
-  asks for table / warmup minutes / fatigue (1–5) — answer any subset or
-  say "skip"; blanks are fine but shouldn't be blank by accident.
+- "Start session" → Claude assigns `session_id` (`Snnn`), confirms the date
+  and asks the mode: **official exam** (full exam, in order, no mid-drill
+  coaching) or **practice** (any subset; coaching allowed). It also asks for
+  warm-up minutes and fatigue (1–5); blanks are fine. The table is assumed
+  to be 9 ft unless the player says otherwise.
 - Name the work: "Start Exam I, F3" / "Start Exam II Masters, S4" /
   "Start RDS at level 7" / "Start PPC" / "Safety challenge" / "Draw matrix".
-- At the start of each drill, call the shot geometry (§3.2) — or say
-  "not relevant" for drills without a fixed geometry.
+- At the start of each drill Claude names it in words with its code ("F2,
+  the stop shot drill"), says what counts as a make, and shows its set-up
+  diagram. The player calls the shot geometry (§3.2), or "not relevant".
+- **Filmed run:** the player shoots the run on video and sends the clip.
+  Claude reads positions and outcomes from it and never asks for a result
+  the video shows; the pipeline measures each stroke.
 - After each drill (or RDS block / PPC layout set), Claude reads back the
-  recorded sequence and score and locks it without asking (ruling
-  2026-11-27, §9); Sean says "undo" if the readback is wrong — the defense
-  against mishears. Claude also shows the drill's diagram
-  (project `drill-diagrams/`) at every drill start.
-- "Save session" writes the session to Drive (§6) and ends with the
-  cross-file check at 0 errors.
-- "Weakness report" pulls the masters and runs the analysis.
+  recorded sequence and score and locks it without asking; "undo" corrects
+  a wrong readback. In exams the readback gives the drill score as X of max
+  and the running exam total.
+- "Save session" commits the session to the data repository (§6). It is
+  complete when `check --full` reports 0 errors and the CI run is green.
+- "Weakness report" runs the full check, then the analysis (§8).
 
 ## 3. Universal call vocabulary
+
+Calls are the fallback when a run isn't filmed. Every call is logged as its
+own shot, including an identical call sent seconds after the last; "undo"
+corrects. A bare cue-ball direction word (wide, forward, back, short, long)
+is no shape with that word as `fail_detail`; pots are made unless a miss is
+called.
 
 | You say | Logged outcome |
 |---|---|
@@ -242,23 +260,18 @@ optional — the layouts are diagram-fixed. A slopped ball counts (pocketed afte
 hit on the lowest ball, even if not the intended pocket), as in RDS
 rotation racks (ruling S014).
 
-## 5. Data dictionary (Drive masters, v2 schema)
+## 5. Data dictionary (v2 schema)
 
 **BU_shots** — one row per attempt, schema unchanged:
 `session_id, date, exam, level, drill, seq, item, sub_attempt, outcome,
-value, fail_detail, notes`. Stored **sharded one file per session**
-(`BU_shots_S001.csv`, `BU_shots_S002.csv`, ...; §6), each with the full
-header; a session too large for one Drive write is stored instead as
-numbered parts (`BU_shots_S008_p1.csv`, `BU_shots_S008_p2.csv`, ...),
-each with the header, rows in order — one form or the other per session,
-never both. Concatenating the live files in (session, part) order
-reproduces the old monolithic master exactly. Loaders read a shard
-directory via `bu_scoring.load_shots()` (or the analysis scripts'
-`--shots <dir>`), which uses `bu_scoring.list_shards()`: it matches only
-`BU_shots_Snnn.csv` / `BU_shots_Snnn_pK.csv`, orders parts numerically,
-refuses a session stored both whole and in parts or with a gap in its
-part numbers, and so skips archives and any retired monolithic
-`BU_shots.csv`.
+value, fail_detail, notes`. Stored as **one immutable file per session**
+(`data/BU_shots_S001.csv`, `data/BU_shots_S002.csv`, ...), each with the
+full header; concatenating them in session order gives the full log.
+Loaders read the directory via `bu_scoring.load_shots()` (or the analysis
+scripts' `--shots <dir>`), which uses `bu_scoring.list_shards()`: it
+matches only `BU_shots_Snnn.csv` (and the older numbered-part form
+`BU_shots_Snnn_pK.csv`, still accepted), orders the files, and refuses a
+session stored both whole and in parts.
 
 | field | semantics |
 |---|---|
@@ -280,39 +293,25 @@ copy that can drift, and the 2026-09-02 audit found exactly that class of
 drift and nothing else. `python bu_scoring.py check <dir>` (§6 step 5)
 compares the three files and fails the save on any contradiction.
 
-**Drill-scores master** (`BU_drill_scores_p1.csv`, `BU_drill_scores_p2.csv`,
-..., or legacy `BU_drill_scores.csv`): `session_id, date, exam, level,
+**Drill-scores master** (`data/BU_drill_scores.csv`): `session_id, date, exam, level,
 drill, score, max, final_position, bonus, n_shots, notes` — derived from
 the shards by `bu_scoring.derive_drill_scores` (the engine validates
 position logs, layout counts, criteria/value consistency, and RDS level
 transitions) and written only by `rebuild-scores`, never appended to or
 edited by hand. Its `notes` column is engine text only (`run=N`,
 `INCOMPLETE ...`, `start N`); context such as "paused after 3 shots"
-belongs in the shot rows' notes or the session row. Since the S015 save
-(ruling 2026-11-07, §9) it is stored as **numbered parts**, each with the
-full header, rows in session order; concatenating the parts header-once
-is exactly the single master. The loader is
-`bu_scoring.load_drill_score_rows(dir)` via `list_drill_score_files()`:
-either a single `BU_drill_scores.csv` or parts `_p1.._pk` with no gaps —
-never both — and archives are ignored. Part layout is the engine's
-(`plan_drill_scores`): a session's rows are re-derived in the part that
-already holds them; a new session joins the last part, unless that part
-is already above 85% of the write ceiling (`CEILING_WARN_FRACTION` x
-`SHARD_PART_MAX_BYTES`), in which case it is **closed** and the session
-opens the next part; a part that would exceed the ceiling pushes its
-trailing session(s) to the front of the next part. Earlier parts
-therefore change only when a session inside them is amended.
+belongs in the shot rows' notes or the session row. It is one file,
+rewritten whole by `rebuild-scores data 0` (the `0` turns off the
+size-based part layout the engine still supports). The loader
+`bu_scoring.load_drill_score_rows(dir)` accepts the single file or
+numbered parts, never both.
 
-**Sessions master** (`BU_sessions_p1.csv`, `BU_sessions_p2.csv`, ...):
+**Sessions master** (`data/BU_sessions.csv`):
 `session_id, date, start_time, exam, level, mode,
 drills_run, table, warmup_min, fatigue_1to5, total_score, placement, notes`.
-Since S012 (ruling 2026-09-08, §9) it is stored as **numbered parts**, each
-with the full header, rows in session order, a new part opened whenever
-the next row would push the current part past the write ceiling (§6).
-Concatenating the parts header-once reproduces the single master. The
-loader is `bu_scoring.load_sessions(dir)` via `list_session_files()`: it
-accepts either a single `BU_sessions.csv` (legacy) or parts `_p1.._pk`
-with no gaps — never both — and ignores archives. `exam`, `level` and
+It is one file, appended to only by `add-session data row.csv 0`. The
+loader `bu_scoring.load_sessions(dir)` accepts the single file or numbered
+parts, never both. `exam`, `level` and
 `drills_run` are derived from the shard (`exam` = exams present in §4
 order joined by `;`; `drills_run` = drill instances in shard order,
 `F5;F5-r2;...`) and are checked against it. `placement` holds Exam I
@@ -335,137 +334,48 @@ the column always means the same thing.
 
 ## 6. Persistence ("save session")
 
-The shots log is **sharded one immutable file per session**; the sessions
-master and the drill-scores master are sharded into numbered parts by
-size (drill scores from the S015 save, when the monolith reached 7.2 KB —
-90% of the ceiling). This keeps each
-Drive write small (a per-session shard is 2-15 KB) — the S007 incident
-(2026-09-01) was the connector failing on the 45 KB full-shots rewrite,
-and the rewrite cost grew O(total history) per save. Sharding makes each
-save O(this session). The old monolithic shots master was split into
-shards on 2026-09-02, verified byte-for-byte against the last monolith;
-the sessions master was split at the S012 save (2026-09-08); the
-drill-scores master at the S015 save (2026-11-07, by renaming the
-unchanged monolith to `BU_drill_scores_p1.csv`); the pre-migration files
-remain in the folder as `*_archive_*` and are never read.
-
-**Payload limit.** The Drive connector's only write path is `create_file`
-with the whole file as `textContent` (`update_file` changes title/parent
-only), and a large payload fails as "No approval received" rather than as
-a clean error. Known points: 4.5 KB succeeded from a phone, 13 KB
-succeeded from a desktop, 45 KB failed. Treat
-`bu_scoring.SHARD_PART_MAX_BYTES` (8 KB) as the ceiling for any single
-write: a shard over it is saved as **parts** (step 2b). When saving from a
-phone, or after any create fails, halve the limit (`parts <file> 4000`).
-
-Locate every file **by title** in Drive folder *BU Billiards Training*
-(IDs change on every save —
-never trust cached IDs). Rename-before-create everywhere, so a failed
-create never loses data. Self-check first: copy `bu_scoring.py` /
-`test_bu_scoring.py` to the sandbox and run the suite (§8); derive scores
-by replay, never by hand.
+The data lives in a private git repository (`data/` for the CSVs,
+`engine/` for the scoring engine and its tests, `docs/` for this
+protocol). A CI workflow runs on every push: the engine tests,
+`check data --full`, a guard that refuses edits to closed shards, and the
+digest selftest. Video files never go in the repository. (In this public
+repository the engine is in `src/` and a scrubbed snapshot of the data is
+in `data/`; the commands below use the private repository's layout.)
 
 **New session `S<nnn>`:**
-1. Run the engine test suite; all tests pass or stop.
-2. **Shots** — first `search_files` the folder for `BU_shots_S<nnn>` (a
-   whole shard or parts with that prefix). If any live file exists, the
-   session is already saved or a previous attempt half-succeeded — stop
-   and reconcile against the conversation; never create a second copy,
-   since duplicate titles make the shard ambiguous. Then:
-   - **2a (fits):** `create_file` `BU_shots_S<nnn>.csv` containing ONLY
-     this session's rows (with the header).
-   - **2b (over the limit):** run `python bu_scoring.py parts
-     BU_shots_S<nnn>.csv [max_bytes]`, which writes `BU_shots_S<nnn>_p1.csv`,
-     `_p2.csv`, ... (header on each, rows in order, cuts between drill
-     instances where possible), and `create_file` each part in order,
-     verifying each by title search before the next. Never upload the
-     whole shard as well as parts.
-   A shard (or part) is immutable once its session is closed and is never
-   rewritten, so there is nothing to archive here.
-3. **Drill scores — generated, never assembled by hand.** `search_files`
-   the folder for `BU_drill_scores` and download **every live
-   drill-scores file** (all `BU_drill_scores_pK.csv`, or the legacy
-   `BU_drill_scores.csv`; filter `_archive_` titles client-side) under
-   their Drive titles into the sandbox directory that holds the new shard;
-   verify each by byte size against Drive `fileSize`. Run `python
-   bu_scoring.py rebuild-scores <dir> [max_bytes]`: it replaces this
-   session's rows with their replay (grouping, run=N handling and the
-   `unscored` skip all live in the engine), keeps every other row
-   unchanged, lays the result out in parts (§5), **rewrites the files in
-   `<dir>`**, and prints one line per drill-scores file with the Drive
-   call it needs — nothing is printed as CSV. Perform exactly those calls,
-   in the order printed, uploading each file's text from `<dir>` verbatim:
-   - `UNCHANGED` — no call.
-   - `RENAME` — `update_file` the live source's **title** only (used once,
-     `BU_drill_scores.csv` → `BU_drill_scores_p1.csv`; content unchanged,
-     so no create).
-   - `REPLACE` — rename the live file to
-     `<its title minus .csv>_archive_YYYYMMDD_HHMM.csv`, then
-     `create_file` the new text under the printed title.
-   - `CREATE` — `create_file` the new title; verify by title search
-     before the next call.
-   A routine save is one `REPLACE` of the last part, or `UNCHANGED` plus
-   one `CREATE` of the next part. When saving from a phone pass the
-   halved limit (`rebuild-scores <dir> 4000`); that may re-cut a part
-   above 4 KB, which the printed lines then show as `REPLACE`s.
-4. **Sessions — appended by the engine.** Download every live
-   `BU_sessions_pK.csv` into the same directory. Write a one-row file
-   `row_S<nnn>.csv` (header + the new row): `python bu_scoring.py fields
-   BU_shots_S<nnn>.csv` prints `exam`, `level` and `drills_run` — copy
-   them, add the human fields (mode, table, warmup, fatigue,
-   total_score/placement per §5) and a `notes` value that holds context
-   only — no scores, finals or counts. Then `python bu_scoring.py
-   add-session <dir> row_S<nnn>.csv`: it verifies the derivable fields
-   against the shard, refuses a duplicate session_id, appends the row to
-   the last part if it still fits under the ceiling or opens the next
-   part, writes that file into `<dir>` and prints its title and size.
-   Exactly one Drive file changes: if the title already exists, rename it
-   to `BU_sessions_pK_archive_YYYYMMDD_HHMM.csv`, then `create_file` the
-   printed file verbatim; a new part is simply created.
-5. **Check, then verify.** Download the new masters back into the same
-   directory and run `python bu_scoring.py check <dir>`; the save is not
-   complete until it reports **0 errors** (warnings are reported to Sean
-   and fixed in the same session if they are his to fix). Then
-   `search_files` the folder and confirm exactly one live file per
-   expected title (one `BU_shots_S<nnn>.csv`, or exactly parts 1..k;
-   drill-scores parts `_p1.._pk` with no gaps and no bare
-   `BU_drill_scores.csv` once split; sessions parts `_p1.._pk` with no
-   gaps and no bare `BU_sessions.csv`) and report the row counts. A WARN
-   that the last drill-scores part is near the ceiling needs no action:
-   the next save closes it and opens the next part. `session_id` = next
-   `Snnn` after the last row of the last sessions part.
+1. Clone the repository and run the engine tests. All pass, or stop.
+2. **Shots.** Write `data/BU_shots_S<nnn>.csv` with only this session's
+   rows and the header. If the file already exists, the session is already
+   saved: stop and reconcile. A shard is immutable once its session is
+   closed.
+3. **Drill scores, generated.** `python engine/bu_scoring.py
+   rebuild-scores data 0` re-derives this session's rows by replay (run=N
+   handling and the `unscored` skip live in the engine) and leaves every
+   other row unchanged. The file is never edited by hand.
+4. **Sessions, appended by the engine.** `python engine/bu_scoring.py
+   fields data/BU_shots_S<nnn>.csv` prints `exam`, `level` and
+   `drills_run`. Write a one-row `row.csv` (header + row) with those, the
+   human fields (mode, warm-up, fatigue, total_score/placement per §5) and
+   a `notes` value that holds context only, with no scores, finals or
+   counts. Then `python engine/bu_scoring.py add-session data row.csv 0`
+   verifies the derived fields against the shard, refuses a duplicate
+   `session_id`, and appends the row.
+5. **Check, commit, push.** `python engine/bu_scoring.py check data
+   --full` must report **0 errors**. Then make one commit, `Save S<nnn>:
+   ...`, push it, and confirm the CI run is green. The save is not
+   complete until it is.
 
-If a step fails partway, the state is always recoverable: archives hold
-the previous masters, and a shard/part that did upload is found by the
-title search in step 2 — resume from the first missing file rather than
-starting over.
+**Amending a past session** (a geometry re-tag or a row correction): fix
+the shard in an `Amend S<nnn>` commit, the only way a closed shard may
+change. Then rerun steps 3–5, and add one clause to the session's `notes`
+saying what was amended. A fact that lives in the shard (a scratch count,
+a final level) is corrected **in the shard**, never in prose elsewhere.
 
-**Amending a past session** (e.g. a geometry re-tag or a row correction):
-rename that session's old shard (or every part) to
-`BU_shots_S<nnn>[_pK]_archive_YYYYMMDD_HHMM.csv`, `create_file` the
-corrected `BU_shots_S<nnn>.csv` (or parts), then run steps 3-5 with the
-corrected shard in the directory — `rebuild-scores` re-derives exactly
-that session — and add one clause to the session's `notes` saying what
-was amended and when (edit the one sessions part that holds the row,
-rename-before-create). The `_archive_` infix keeps the corrected shard the
-only live file that `list_shards` sees. A fact that lives in the shard
-(a scratch count, a final level) is corrected **in the shard**, never by
-editing prose elsewhere.
-
-**Rule changes** (a new ruling, a scorer change, a schema change) are
-made in this document and in the engine in the same session they are
-adopted, with a line in the rulings log (§9). If an engine change
-re-scores history, `check --full` shows every changed row before the
-regenerated master is written; changed historical scores are reported to
-Sean, never silently overwritten. **Engine files edited in a session are
-written back to project knowledge in that same session** — the S012
-sessions-sharding patch lived only in its conversation for five weeks and
-had to be rebuilt (2026-10-16); a fix that is not in the project does not
-exist.
-
-Recovery: an unsaved session lives in its conversation — ask Claude to
-search past conversations in this project and reconstruct the rows, then
-save as above.
+**Rule changes** (a new ruling, a scorer change, a schema change) go into
+this document and the engine in the same commit, with a line in the
+rulings log (§9). If an engine change re-scores history, `check --full`
+shows every changed row before the regenerated file is written, and
+changed historical scores are reported, never silently overwritten.
 
 ## 7. Official conditions & BU ratings
 
@@ -496,11 +406,11 @@ Historical logs: the workbook `BU_scoresheets_and_logs_spreadsheet.xlsx`
 now carries log sheets for every exam — the official Log 1 / Log II(B/M/D)
 plus added sheets Log III, Log IV (RDS), Log V (PPC), Log VI (SC),
 Log VII (DMX), and Log FMX (each row computes its own TOTAL/SCORE; the
-RDS sheet looks up the rating). The Drive CSVs remain the source of
+RDS sheet looks up the rating). The CSVs in the data repository remain the source of
 truth — the workbook is the human-readable record and can be regenerated
 from the CSVs on request.
 
-## 7.5 Reference library (docs worth having in project knowledge)
+## 7.5 Reference library
 
 Already in: exam instructions/score sheets/logs for I–VII, RDS handout,
 table setup, the scoresheet workbook, Exam VIII's official score sheet
@@ -571,7 +481,7 @@ the archives are huge and would pollute project search):
 - Physics layer: drdavepoolinfo.com/physics/ — the Technical Proofs (TP)
   collection and the Coriolis compilation; article reference numbers
   (NV/HSV/TP) resolve on drdavepoolinfo.com.
-- Video references: `drdave_video_index.md` in project knowledge lists
+- Video references: `drdave_video_index.md` (kept with the project files, not in this repository) lists
   all ~611 Dr. Dave YouTube videos with URLs — cite from it whenever a
   visual resource would help, with timestamped deep links
   (`https://youtu.be/<id>?t=<seconds>`). Transcripts: a few
@@ -595,62 +505,37 @@ it tracked and we'll add it.
 
 ## 8. Scoring engine & analysis (run by Claude)
 
-`bu_scoring.py`, `test_bu_scoring.py`, `bu_weakness_report.py`,
-`bu_skill_model.py`, and `test_bu_skill_model.py` live in this project's
-knowledge files. Claude executes them — no local setup is
-required or expected. Copy all five into one sandbox directory: the two
-analysis scripts import `bu_scoring` for the shard loader.
+`bu_scoring.py`, `bu_skill_model.py`, `bu_weakness_report.py` and their
+tests live with the data. Claude executes them, so no local setup is
+required.
 
-Self-check contract: before deriving any drill score ("save session") or
-running any analysis ("weakness report"), Claude copies the engine from
-the project files into its sandbox and runs the test suite —
-`pytest test_bu_scoring.py` where pytest exists, otherwise
-`python test_bu_scoring.py` (the suite carries a built-in zero-dependency
-runner precisely because some sandboxes, voice sessions in particular,
-have no pytest and no network to install it). Both routes run the
-identical tests. All tests must pass before any score is derived, saved,
-or reported. A test *failure* means the engine copy is stale or
-corrupted — stop and flag it, never fall back to scoring by prose rules.
-A missing tool is a reason to use the fallback runner, never a reason to
-skip the check. `bu_scoring.py` is stdlib-only, so scoring and saving
-work in minimal sandboxes; the weakness report needs pandas/matplotlib —
-if the current sandbox lacks them, run the report from a web/text
-session instead.
+**Self-check contract.** Before deriving any score or running any
+analysis, run the test suite: `pytest`, or `python test_bu_scoring.py`
+(a zero-dependency runner for minimal sandboxes). Both run the same
+tests. A failure means the engine is broken: stop and flag it, and never
+fall back to scoring by prose rules. `bu_scoring.py` is stdlib-only. The
+weakness report needs pandas and matplotlib.
 
-Weakness report: Claude searches the Drive folder for every live
-`BU_shots_S` file (whole shards and `_pK` parts; skip anything with
-`_archive_` in the title) plus every live `BU_drill_scores_pK.csv` (or
-the legacy `BU_drill_scores.csv`) and every live `BU_sessions_pK.csv`,
-downloads them into one directory under their
-Drive titles, and runs the **full audit** first:
-`python bu_scoring.py check <dir> --full`. Errors are fixed before any
-analysis is reported (a stale drill-scores master is regenerated with
-`rebuild-scores` and saved per §6 step 3; a contradiction in a shard is
-an amendment per §6). Then `python bu_weakness_report.py --shots
-<shard-dir> --out report/` (a single CSV path also works) returns the
-tables and plots, and `python bu_skill_model.py <shard-dir>` the
-cross-instrument model. Geometry tokens (`pocket=`, `cb=`) are parsed
-automatically into per-pocket success splits. (The scripts also run fine
-locally in PyCharm if ever wanted, but that is optional and not part of
-the workflow.)
+**Weakness report.** Run the full audit first: `python bu_scoring.py
+check data --full`. Errors are fixed before any analysis is reported (a
+stale drill-scores file is regenerated with `rebuild-scores`; a
+contradiction in a shard is an amendment per §6). Then `python
+bu_weakness_report.py --shots data --out report/` gives the tables and
+plots, and `python bu_skill_model.py data` gives the cross-instrument
+model. Geometry tokens (`pocket=`, `cb=`) are parsed into per-pocket
+success splits. At the end, `bu_analysis_export.py` writes the analysis
+sidecar that the weekly digest reads.
 
-Weekly digest (scheduled task, Fridays): `bu_weekly_digest.py` (project
-knowledge, path `claude/bu_weekly_digest.py`) reads only the two derived
-masters — every live `BU_sessions_pK.csv` (passed together to
-`--sessions`) and every live `BU_drill_scores_pK.csv` (passed together to
-`--scores`; both merged header-once; a single legacy file also works) —
-and renders
-the week as tables and figures — stat tiles, the week's
-sessions, ladder small multiples (start→final per run, this week vs
-earlier), BU-drill lifetime means with the three lowest highlighted,
-supplemental drills, a cadence strip, hygiene findings, and — when the analysis sidecar is supplied — skill-frontier/trend panels and a weakness section — plus the
-≤ 250-word text digest on stdout. The scheduled task runs its `--selftest`,
-generates the page, and republishes it to the fixed artifact URL recorded in
-the task prompt, so the link never changes. The frontier and weakness sections come from the shot-level sidecar `claude/bu_analysis_latest.json` (project knowledge), written by `claude/bu_analysis_export.py` at the end of a weakness report (after `check --full` at 0 errors) and passed to the script via `--analysis`; the weekly task reads the sidecar doc but still never opens a shot shard, the page stamps the sidecar's data-through date, and per-session frontier trends are tested last-vs-first at 95% — "no detectable trend" is the expected verdict at this sample size. It never touches Drive beyond
-reading the masters, never re-derives a score, and never reads numbers
-from prose; movement and focus are labelled descriptive until there are
-enough sessions for trends. Any change to the digest's rules is made in the
-script (and its selftest) and in the task prompt in the same session.
+**Weekly digest.** `bu_weekly_digest.py` reads only the two derived files
+(`--sessions`, `--scores`), plus the analysis sidecar (`--analysis`) and
+the skill plan (`--plan`) when given. It renders the week as a
+self-contained HTML page plus a short text digest: stat tiles, the week's
+sessions, ladder small multiples (start → final per run), lifetime drill
+means, cadence and hygiene findings, frontier trends, and the skill plan
+(the stroke-video finding, one cue and its test per drill). It never
+re-derives a score and never reads numbers from prose. Per-session
+frontier trends are tested last-vs-first at 95%, and "no detectable trend"
+is the expected verdict at this sample size.
 
 ## 9. Rulings log
 
@@ -686,3 +571,5 @@ lives only in a session's notes is a drift waiting to happen.
 | 2026-11-27 | S025 | Drill readbacks auto-lock: Claude posts the sequence and score as locked without asking for confirmation, and Sean corrects with "undo" (Sean: "you dont have to ask me"); amends the confirm-before-locking step. Claude attaches the drill's diagram from the project's `drill-diagrams/` folder at every drill start. A bare shot code sent after a clarifying question is a new shot, not the answer, unless it plainly answers it (S025 F5 shot 6). First applied S025 | §2 session lifecycle; engine unchanged |
 | 2026-11-29 | S023 | Exam II S2: a ball pocketed on a shot that contacts another ball does not count (Sean, 2026-11-22: "made contact so 0"); the S1 sheet counts it, the S2 sheet is silent. An Exam I drill voided by a setup error (S023 F7: object ball in the wrong spot, Sean restarted) is stored as an unscored first instance (`unscored` on every row) and the official drill carries `run=2`. An Exam II started official and made unofficial mid-session stores S1/S2 as scored practice pairs tagged `practice` and S3 layout practice as `unscored; blocked`; session total_score/placement cover the completed official unit only (Exam I). First applied S023 | §4 Exam II; engine unchanged |
 | 2026-11-30 | S029 | A bare cue-ball direction word ("wide", "forward", "back"/"backward") is no shape (`miss_position`, the word as fail_detail); every pot is made unless Sean says "miss" (Sean: "wide is cueball direction. ill say if i miss"). Ladder runs filmed without calls are logged from the video: setup position per shot, outcome from the next setup, last shot from Sean's thumbs up/down to the camera; rows carry notes `filmed; video-inferred; no direction called`. First applied F2 r3-r7, F4 r1-r2 (practice) | §3 vocabulary; engine unchanged |
+| 2026-12-01 | S029 | Filmed runs are the default record: one video per run, no calls while shooting; results are read from the video (each ladder shot from the next set-up, the last shot from a thumbs up or down to the camera), and the player is never asked for a result the video shows. Typed or spoken calls are the fallback | §1, §2, §3 |
+| 2026-12-03 | — | Data moved to a private git repository: one shard per session plus single `BU_drill_scores.csv` and `BU_sessions.csv` (engine run with max_bytes 0, no parts), one commit per save, CI runs the tests, `check data --full` and a shard-immutability guard on every push. The earlier cloud-drive store is a frozen archive and is never written | §5, §6, §8 |
