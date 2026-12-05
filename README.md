@@ -10,6 +10,8 @@ A drill score tells you *whether* a shot worked. Video tells you *why*. This pro
 
 **[Pool Stroke Analysis from Slow-Motion Phone Video: 180 Shots Measured](https://youtu.be/iRpJBmJluD4)** (9 min 23 s). A narrated walk-through of 180 shots filmed at 120 to 240 fps: what the stroke does well, what costs the most, and what the drill results add. Every overlay is drawn from the pipeline's measurements; the film's code is in [`stroke_video/narrated_film/`](stroke_video/narrated_film/).
 
+The filming and the checklist follow Dr. Dave Alciatore's stroke analysis method: his video [Stroke Video Analysis: How to Find and Fix Technique Flaws](https://youtu.be/JDkmo-OQdEg), the [stroke video analysis procedure (PDF)](https://drdavepoolinfo.com/resource_files/stroke_video_analysis.pdf) and the [Pool Fundamentals Best Practices Check List (PDF)](https://drdavepoolinfo.com/resource_files/fundamentals_check_list.pdf).
+
 ![F2 stop shot: tip height from video against ladder position](examples/stroke_video/f2_height_vs_position.png)
 
 *70 stop shots filmed at 120 fps inside the BU Exam I stop-shot ladder (F2). Each mark is one shot. The height comes from the video, and good or not good comes from the drill. The good stops fall on one line, about 2.4 mm (a fifth of a tip) lower on the cue ball for each position farther back. Most failures sit outside a ±1.5 mm window around that line.*
